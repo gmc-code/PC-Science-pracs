@@ -1,0 +1,350 @@
+/* ==========================================================================
+   0. Buttons & Control Panel UI
+   ========================================================================== */
+
+.wordjumble-global-panel {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.wordjumble-btn-score,
+.wordjumble-btn-reset,
+.wordjumble-btn-auto {
+  padding: 0.45rem 0.9rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.15s ease-in-out;
+  border: 1px solid transparent;
+}
+
+.wordjumble-btn-score {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.wordjumble-btn-score:hover {
+  background-color: #1d4ed8;
+}
+
+.wordjumble-btn-score:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  filter: grayscale(100%);
+}
+
+.wordjumble-btn-reset {
+  background-color: #ffffff;
+  color: #475569;
+  border-color: #cbd5e1;
+}
+
+.wordjumble-btn-reset:hover {
+  background-color: #f8fafc;
+  color: #1e293b;
+}
+
+.wordjumble-output {
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.35rem 0.65rem;
+  border-radius: 6px;
+  margin-left: auto;
+  background-color: #ffffff;
+  color: #334155;
+  border: 1px solid #e2e8f0;
+}
+
+/* Score Badges */
+.wordjumble-output.high {
+  background-color: #dcfce7;
+  color: #15803d;
+  border-color: #bbf7d0;
+}
+
+.wordjumble-output.medium {
+  background-color: #fef9c3;
+  color: #a16207;
+  border-color: #fef08a;
+}
+
+.wordjumble-output.low {
+  background-color: #fee2e2;
+  color: #b91c1c;
+  border-color: #fca5a5;
+}
+
+/* ==========================================================================
+   1. Base Component Layout
+   ========================================================================== */
+.wordjumble-block {
+  padding: 0.8rem;
+  margin-bottom: 0.8rem;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  border: 1px solid #cbd5e1;
+  background-color: #ffffff;
+}
+
+.wordjumble-instructions {
+  font-weight: 600;
+  margin-bottom: 0.6em;
+  font-size: 1rem;
+  color: #334155;
+}
+
+/* ==========================================================================
+   2. Instruction Colors
+   ========================================================================== */
+.wordjumble-block.wj-color-red .wordjumble-instructions,
+.wordjumble-block.wj-color-participant .wordjumble-instructions { color: #d62728; }
+
+.wordjumble-block.wj-color-green .wordjumble-instructions,
+.wordjumble-block.wj-color-process .wordjumble-instructions { color: #2ca02c; }
+
+.wordjumble-block.wj-color-blue .wordjumble-instructions,
+.wordjumble-block.wj-color-circumstance .wordjumble-instructions { color: #4a3dff; }
+
+.wordjumble-block.wj-color-conj .wordjumble-instructions,
+.wordjumble-block.wj-color-part .wordjumble-instructions { color: #6b7280; }
+
+.wordjumble-block.wj-color-theme .wordjumble-instructions { color: #1f77b4; }
+.wordjumble-block.wj-color-rheme .wordjumble-instructions { color: #111827; }
+
+/* ==========================================================================
+   3. Themes & Style Variants
+   ========================================================================== */
+.wordjumble-block.theme-white { background-color: #ffffff !important; border-color: #cbd5e1 !important; }
+.wordjumble-block.theme-light { background-color: #f8fafc !important; border-color: #e2e8f0 !important; }
+
+.wordjumble-block.wj-style-filled { border-width: 1px; border-style: solid; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02); }
+.wordjumble-block.wj-style-plain { background-color: transparent !important; border: none !important; box-shadow: none !important; padding-left: 0; padding-right: 0; }
+
+/* ==========================================================================
+   4. Single-Column Layout & Interactive Inputs
+   ========================================================================== */
+.wordjumble-content {
+  display: flex;
+  flex-direction: column; /* Forces one word-input pair per line */
+  gap: 0.25rem;           /* Reduces vertical space between lines */
+  font-family: "Consolas", "Courier New", Courier, monospace;
+  font-size: 18px;
+  margin: 0.3em 0;
+  color: #0f172a;
+}
+
+/* Individual word item layout */
+.wj-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.1rem 0;     /* Tight line height */
+}
+
+/* Jumbled word label styling */
+.wj-word {
+  font-weight: 500;
+  font-size: calc(16px * var(--wj-scale, 1));
+  padding: 0.2rem 0.2rem;
+  /* background-color: #f1f5f9; */
+  border-radius: 4px;
+  min-width: 18ch;       /* Gives words uniform starting alignment */
+  text-align: left;
+}
+
+/* Input field sizing for 25 characters */
+.wj-input {
+  font-family: inherit;
+  font-size: calc(18px * var(--wj-scale, 1)) !important;
+  width: 25ch !important;           /* Comfortably handles 25 characters */
+  max-width: 100%;                  /* Responsive safeguard */
+  padding: 0.2rem 0.2rem;          /* Compact vertical padding */
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  box-sizing: border-box;            /* Ensures padding stays inside input width */
+  outline: none;
+  transition: all 0.15s ease-in-out;
+}
+
+.wj-input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+.wj-input:disabled {
+  background-color: #f8fafc;
+  cursor: not-allowed;
+}
+
+.wj-input.wj-correct {
+  border-color: #22c55e !important;
+  background-color: #f0fdf4 !important;
+  color: #15803d !important;
+  font-weight: 600;
+}
+
+.wj-input.wj-incorrect {
+  border-color: #ef4444 !important;
+  background-color: #fef2f2 !important;
+  color: #b91c1c !important;
+  text-decoration: line-through;
+}
+
+.wj-correct-answer {
+  font-size: calc(16px * var(--wj-scale, 1));
+  font-weight: 600;
+  color: #15803d;
+  margin-left: 0.3em;
+}
+
+.wj-space {
+  display: inline-block;
+  width: 0.45em;
+}
+
+/* Hide line break tags in favor of flex column */
+.wordjumble-content br {
+  display: none;
+}
+/* ==========================================================================
+   5. Letter Tiles Mode (:tiles:)
+   ========================================================================== */
+.wj-tile-item {
+  flex-wrap: wrap;
+  padding: 0.25rem 0;
+}
+
+.wj-tiles {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 1px;
+  padding: 0.3rem;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  transition: border-color 0.15s, background-color 0.15s;
+}
+
+.wj-tile {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.1em;
+  height: 2.0em;
+  padding: 0;
+  margin: 0;
+  font-family: "Consolas", "Courier New", Courier, monospace;
+  font-size: calc(20px * var(--wj-scale, 1) * var(--wj-fit, 1));
+  font-weight: 700;
+  color: #0f172a;
+  background: #e2e8f0;
+  border: 2px solid rgba(15, 23, 42, 0.25);
+  border-bottom-width: 4px;
+  border-radius: 7px;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;           /* lets fingers drag tiles instead of scrolling */
+  position: relative;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.wj-tile:hover:not(:disabled):not(.wj-locked) { transform: translateY(-2px); }
+.wj-tile:focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; }
+
+/* A different colour for each letter (follows the letter when it moves) */
+.wj-tc-0  { background: #fecaca; border-color: #ef4444; }
+.wj-tc-1  { background: #fed7aa; border-color: #f97316; }
+.wj-tc-2  { background: #fef08a; border-color: #ca8a04; }
+.wj-tc-3  { background: #bbf7d0; border-color: #16a34a; }
+.wj-tc-4  { background: #a5f3fc; border-color: #0891b2; }
+.wj-tc-5  { background: #bfdbfe; border-color: #2563eb; }
+.wj-tc-6  { background: #ddd6fe; border-color: #7c3aed; }
+.wj-tc-7  { background: #fbcfe8; border-color: #db2777; }
+.wj-tc-8  { background: #d9f99d; border-color: #65a30d; }
+.wj-tc-9  { background: #99f6e4; border-color: #0d9488; }
+.wj-tc-10 { background: #fde68a; border-color: #b45309; }
+.wj-tc-11 { background: #c7d2fe; border-color: #4f46e5; }
+
+/* Kept first/last letters: fixed in place */
+.wj-tile.wj-locked {
+  background: #f1f5f9;
+  border-color: #94a3b8;
+  border-style: dashed;
+  border-bottom-width: 2px;
+  color: #475569;
+  cursor: default;
+}
+
+/* First click: selected tile waiting for its swap partner */
+.wj-tile.wj-selected {
+  transform: translateY(-5px);
+  box-shadow: 0 0 0 3px #ffffff, 0 0 0 6px #2563eb, 0 6px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* While dragging */
+.wj-tile.wj-dragging {
+  cursor: grabbing;
+  z-index: 10;
+  box-shadow: 0 10px 18px rgba(0, 0, 0, 0.28);
+  transition: none;
+}
+
+/* Little bounce after a swap or drop */
+.wj-tile.wj-moved { animation: wj-pop 0.25s ease; }
+@keyframes wj-pop {
+  0%   { transform: scale(0.85); }
+  60%  { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+.wj-tile:disabled { cursor: default; opacity: 1; }
+
+/* Check results */
+.wj-tile-item.wj-correct .wj-tiles   { border-color: #22c55e; background-color: #f0fdf4; }
+.wj-tile-item.wj-incorrect .wj-tiles { border-color: #ef4444; background-color: #fef2f2; }
+.wj-tile-item.wj-correct .wj-tiles::after {
+  content: "\2713";
+  align-self: center;
+  margin-left: 0.3rem;
+  color: #15803d;
+  font-weight: 700;
+  font-size: calc(22px * var(--wj-scale, 1));
+}
+.wj-tile-item .wj-correct-answer { align-self: center; }
+
+@media print {
+  .wj-tile { box-shadow: none !important; transform: none !important; }
+}
+
+/* :uppercase: - typed answers are shown in capitals too */
+.wj-uppercase .wj-input { text-transform: uppercase; }
+
+/* :fit: - long words stay on one line; tiles get narrower, then smaller (see wordjumble.js) */
+.wj-fit .wj-tiles { flex-wrap: nowrap; }
+.wj-fit .wj-tiles.wj-tight .wj-tile {
+  width: 1.6em;
+  border-width: 1.5px;
+  border-bottom-width: 3px;
+  border-radius: 5px;
+}
+
+/* Auto feedback toggle: correct words are marked as soon as they are done */
+.wordjumble-btn-auto {
+  background-color: #ffffff;
+  color: #475569;
+  border-color: #cbd5e1;
+}
+.wordjumble-btn-auto:hover { background-color: #f8fafc; color: #1e293b; }
+.wordjumble-btn-auto[aria-pressed="true"] {
+  background-color: #dcfce7;
+  color: #15803d;
+  border-color: #22c55e;
+}
+.wordjumble-btn-auto:disabled { opacity: 0.5; cursor: not-allowed; }

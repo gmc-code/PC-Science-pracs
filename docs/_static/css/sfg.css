@@ -1,0 +1,411 @@
+/* _static/sfg.css */
+
+/* ========================================== */
+/* 0. Global Role HSL Variable Definitions    */
+/* ========================================== */
+
+:root {
+  /* Grammatical Role Base HSL Values */
+  --hsl-participant: hsl(360, 69%, 50%);    /* Red */
+  --hsl-process: hsl(120, 57%, 40%);        /* Green */
+  --hsl-circumstance: hsl(244, 100%, 62%);  /* Bright Blue / Violet */
+  --hsl-conjunction: hsl(218, 11%, 49%);   /* Gray */
+  --hsl-text_connective: hsl(218, 11%, 49%);   /* Gray */
+  --hsl-part: hsl(218, 11%, 49%);          /* Gray */
+  --hsl-theme: hsl(204, 70%, 41%);         /* Muted Blue */
+  --hsl-rheme: hsl(220, 43%, 11%);         /* Dark Charcoal / Black */
+
+  /* SFL Nominal Group Sub-Element Base HSL Values (Participant Palette) */
+  --hsl-premodifier: var(--hsl-describer);     /* Burnt Orange / Terracotta */
+  --hsl-pointer: hsl(38, 92%, 50%);       /* Amber/Gold */
+  --hsl-numerative: hsl(25, 95%, 53%);    /* Warm Orange */
+  --hsl-describer: hsl(14, 88%, 53%);     /* Burnt Orange / Terracotta */
+  --hsl-classifier: hsl(350, 75%, 48%);    /* Crimson / Deep Red */
+  --hsl-thing: var(--hsl-participant);     /* Primary Red (Core Participant) */
+  --hsl-qualifier: hsl(282, 55%, 52%);    /* Purple (Bridges red participant to blue circumstance) */
+  --hsl-postmodifier: var(--hsl-qualifier);    /* Purple (Bridges red participant to blue circumstance) */
+
+  /* Clause Structure Base HSL Values */
+  --hsl-independent: hsl(231, 38%, 57%);   /* Slate Blue */
+  --hsl-dependent: hsl(271, 38%, 57%);     /* Purple */
+  --hsl-embedded: hsl(317, 65%, 67%);      /* Pink */
+  --hsl-relative: hsl(28, 100%, 53%);      /* Orange */
+  --hsl-projected: hsl(11, 29%, 42%);      /* Brown */
+
+  /* Legacy Generic Color Aliases */
+  --hsl-red: var(--hsl-participant);
+  --hsl-green: var(--hsl-process);
+  --hsl-blue: var(--hsl-circumstance);
+
+  /* Admonition Theme Variables */
+  --admonition-text-color: #404040;
+  --admonition-text-white: #ffffff;
+
+  --premise-main: hsl(205, 100%, 46%);
+  --premise-bg: hsl(205, 100%, 97%);
+  --premise-title-bg: hsl(205, 100%, 75%);
+
+  --reasoning-main: hsl(360, 100%, 46%);
+  --reasoning-bg: hsl(360, 100%, 97%);
+  --reasoning-title-bg: hsl(360, 100%, 75%);
+
+  --outcome-main: hsl(120, 100%, 46%);
+  --outcome-bg: hsl(120, 100%, 97%);
+  --outcome-title-bg: hsl(120, 100%, 75%);
+
+  --pro-main: hsl(280, 100%, 46%);
+  --pro-bg: hsl(280, 100%, 97%);
+  --pro-title-bg: hsl(280, 100%, 75%);
+
+  --mcq-main: hsl(60, 100%, 46%);
+  --mcq-bg: hsl(60, 100%, 97%);
+  --mcq-title-bg: hsl(60, 100%, 75%);
+
+  --cloze-main: hsl(70, 100%, 46%);
+  --cloze-bg: hsl(70, 100%, 97%);
+  --cloze-title-bg: hsl(70, 100%, 75%);
+
+  --shortanswer-main: hsl(45, 100%, 46%);
+  --shortanswer-bg: hsl(45, 100%, 97%);
+  --shortanswer-title-bg: hsl(45, 100%, 75%);
+
+  --match-main: hsl(210, 100%, 46%);
+  --match-bg: hsl(210, 100%, 97%);
+  --match-title-bg: hsl(210, 100%, 75%);
+}
+
+/* ========================================== */
+/**  sfg colours using roles directive       */
+/* ========================================== */
+
+/* ========================================== */
+/* 1. Plain Text Roles (*p)                  */
+/* ========================================== */
+
+span.participantp   { color: var(--hsl-participant); }
+span.processp       { color: var(--hsl-process); }
+span.circumstancep  { color: var(--hsl-circumstance); }
+span.conjunctionp   { color: var(--hsl-conjunction); }
+span.text_connectivep   { color: var(--hsl-text_connective); }
+span.partp          { color: var(--hsl-part); }
+span.themep         { color: var(--hsl-theme); }
+span.rhemep         { color: var(--hsl-rheme); }
+
+/* Nominal Group Plain Text Additions */
+span.premodifierp  { color: var(--hsl-premodifier); }
+span.pointerp      { color: var(--hsl-pointer); }
+span.numerativep   { color: var(--hsl-numerative); }
+span.describerp    { color: var(--hsl-describer); }
+span.classifierp   { color: var(--hsl-classifier); }
+span.thingp        { color: var(--hsl-thing); font-weight: bold; }
+span.qualifierp    { color: var(--hsl-qualifier); }
+span.postmodifierp { color: var(--hsl-postmodifier); }
+
+/* Clause Structure Extensions */
+span.independentp   { color: var(--hsl-independent); }
+span.dependentp     { color: var(--hsl-dependent); }
+span.embeddedp      { color: var(--hsl-embedded); }
+span.relativep      { color: var(--hsl-relative); }
+span.projectedp     { color: var(--hsl-projected); }
+
+/* ========================================== */
+/* 2. Bordered Roles                         */
+/* ========================================== */
+
+span.participant,
+span.process,
+span.circumstance,
+span.conjunction,
+span.text_connective,
+span.part,
+span.theme,
+span.rheme,
+span.premodifier,
+span.pointer,
+span.numerative,
+span.describer,
+span.classifier,
+span.thing,
+span.qualifier,
+span.postmodifier,
+span.independent,
+span.dependent,
+span.embedded,
+span.relative,
+span.projected {
+  padding: 0.05em 0.25em;
+  border-radius: 0.2em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  line-height: normal;
+  border-style: solid;
+  border-width: 1px;
+}
+
+span.participant   { color: var(--hsl-participant); border-color: var(--hsl-participant); }
+span.process       { color: var(--hsl-process); border-color: var(--hsl-process); }
+span.circumstance  { color: var(--hsl-circumstance); border-color: var(--hsl-circumstance); }
+span.conjunction   { color: var(--hsl-conjunction); border-color: var(--hsl-conjunction); font-style: italic; }
+span.text_connective   { color: var(--hsl-text_connective); border-color: var(--hsl-text_connective); font-style: italic; }
+span.part          { color: var(--hsl-part); border-color: var(--hsl-part); font-style: italic; }
+span.theme         { color: var(--hsl-theme); border-color: var(--hsl-theme); }
+span.rheme         { color: var(--hsl-rheme); border-color: var(--hsl-rheme); }
+
+/* Nominal Group Bordered Additions */
+span.premodifier  { color: var(--hsl-premodifier); border-color: var(--hsl-premodifier); }
+span.pointer      { color: var(--hsl-pointer); border-color: var(--hsl-pointer); }
+span.numerative   { color: var(--hsl-numerative); border-color: var(--hsl-numerative); }
+span.describer    { color: var(--hsl-describer); border-color: var(--hsl-describer); }
+span.classifier   { color: var(--hsl-classifier); border-color: var(--hsl-classifier); }
+span.thing        { color: var(--hsl-thing); border-color: var(--hsl-thing); font-weight: bold; }
+span.qualifier    { color: var(--hsl-qualifier); border-color: var(--hsl-qualifier); }
+span.postmodifier { color: var(--hsl-postmodifier); border-color: var(--hsl-postmodifier); }
+
+/* Clause Structure Additions */
+span.independent   { color: var(--hsl-independent); border-color: var(--hsl-independent); }
+span.dependent     { color: var(--hsl-dependent); border-color: var(--hsl-dependent); }
+span.embedded      { color: var(--hsl-embedded); border-color: var(--hsl-embedded); }
+span.relative      { color: var(--hsl-relative); border-color: var(--hsl-relative); }
+span.projected     { color: var(--hsl-projected); border-color: var(--hsl-projected); }
+
+/* ========================================== */
+/* 3. Filled Background Chip Roles (*b)      */
+/* ========================================== */
+
+span.participantb,
+span.processb,
+span.circumstanceb,
+span.conjunctionb,
+span.text_connectiveb,
+span.partb,
+span.themeb,
+span.rhemeb,
+span.premodifierb,
+span.pointerb,
+span.numerativeb,
+span.describerb,
+span.classifierb,
+span.thingb,
+span.qualifierb,
+span.postmodifierb,
+span.independentb,
+span.dependentb,
+span.embeddedb,
+span.relativeb,
+span.projectedb {
+  color: #f8fafc;
+  padding: 0.05em 0.25em;
+  border-radius: 0.2em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  line-height: normal;
+}
+
+/* Individual backgrounds */
+span.participantb   { background-color: var(--hsl-participant); }
+span.processb       { background-color: var(--hsl-process); }
+span.circumstanceb  { background-color: var(--hsl-circumstance); }
+span.conjunctionb   { background-color: var(--hsl-conjunction); font-style: italic; }
+span.text_connectiveb   { background-color: var(--hsl-text_connective); font-style: italic; }
+span.partb          { background-color: var(--hsl-part); font-style: italic; }
+span.themeb         { background-color: var(--hsl-theme); font-weight: 600; }
+span.rhemeb         { background-color: var(--hsl-rheme); }
+
+/* Nominal Group Background Additions */
+span.premodifierb  { background-color: var(--hsl-premodifier); }
+span.pointerb      { background-color: var(--hsl-pointer); }
+span.numerativeb   { background-color: var(--hsl-numerative); }
+span.describerb    { background-color: var(--hsl-describer); }
+span.classifierb   { background-color: var(--hsl-classifier); }
+span.thingb        { background-color: var(--hsl-thing); font-weight: bold; }
+span.qualifierb    { background-color: var(--hsl-qualifier); }
+span.postmodifierb { background-color: var(--hsl-postmodifier); }
+
+/* Clause Structure Background Additions */
+span.independentb   { background-color: var(--hsl-independent); }
+span.dependentb     { background-color: var(--hsl-dependent); }
+span.embeddedb      { background-color: var(--hsl-embedded); }
+span.relativeb      { background-color: var(--hsl-relative); }
+span.projectedb     { background-color: var(--hsl-projected); }
+
+span.participantb,
+span.processb,
+span.circumstanceb,
+span.partb,
+span.conjunctionb,
+span.text_connectiveb,
+span.themeb,
+span.rhemeb,
+span.premodifierb,
+span.pointerb,
+span.numerativeb,
+span.describerb,
+span.classifierb,
+span.thingb,
+span.qualifierb,
+span.postmodifierb,
+span.independentb,
+span.dependentb,
+span.embeddedb,
+span.relativeb,
+span.projectedb {
+  box-shadow: inset 0 -1px 0 rgba(255, 255, 255, 0.15);
+}
+
+/* Print fallback */
+@media print {
+  span.participantb,
+  span.processb,
+  span.circumstanceb,
+  span.partb,
+  span.conjunctionb,
+  span.text_connectiveb,
+  span.themeb,
+  span.rhemeb,
+  span.premodifierb,
+  span.pointerb,
+  span.numerativeb,
+  span.describerb,
+  span.classifierb,
+  span.thingb,
+  span.qualifierb,
+  span.postmodifierb,
+  span.independentb,
+  span.dependentb,
+  span.embeddedb,
+  span.relativeb,
+  span.projectedb {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    background-color: transparent !important;
+    color: #000 !important;
+    border: 1px solid currentColor;
+  }
+}
+
+/* ========================================== */
+/* Variable & Pro Colors via Roles            */
+/* ========================================== */
+
+span.p, .p, span.cv, .cv   { color: var(--hsl-theme); }
+span.r, .r, span.dv, .dv   { color: var(--hsl-participant); }
+span.o, .o, span.iv, .iv   { color: var(--hsl-process); }
+
+span.pb, .pb, span.cvb, .cvb { color: var(--hsl-theme); font-weight: bold; }
+span.rb, .rb, span.dvb, .dvb { color: var(--hsl-participant); font-weight: bold; }
+span.ob, .ob, span.ivb, .ivb { color: var(--hsl-process); font-weight: bold; }
+
+/* ========================================== */
+/* Admonitions via Class                     */
+/* ========================================== */
+
+.admonition.premise { color: var(--admonition-text-color); border-left: 6px solid var(--premise-main); background-color: var(--premise-bg); }
+.admonition.premise .admonition-title { background-color: var(--premise-title-bg); color: var(--admonition-text-color); font-weight: normal; font-size: 20px; text-transform: capitalize; }
+
+.admonition.reasoning { color: var(--admonition-text-color); border-left: 6px solid var(--reasoning-main); background-color: var(--reasoning-bg); }
+.admonition.reasoning .admonition-title { background-color: var(--reasoning-title-bg); color: var(--admonition-text-color); font-weight: normal; font-size: 20px; text-transform: capitalize; }
+
+.admonition.outcome { color: var(--admonition-text-color); border-left: 6px solid var(--outcome-main); background-color: var(--outcome-bg); }
+.admonition.outcome .admonition-title { background-color: var(--outcome-title-bg); color: var(--admonition-text-color); font-weight: normal; font-size: 20px; text-transform: capitalize; }
+
+.admonition.pro { color: var(--admonition-text-color); border-left: 6px solid var(--pro-main); background-color: var(--pro-bg); }
+.admonition.pro .admonition-title { background-color: var(--pro-title-bg); color: var(--admonition-text-color); font-weight: normal; font-size: 20px; text-transform: capitalize; }
+
+div.admonition.mcq { color: var(--admonition-text-color); border-left: 6px solid var(--mcq-main); background-color: var(--mcq-bg); }
+div.admonition.mcq p.admonition-title { color: var(--admonition-text-color); background-color: var(--mcq-title-bg); font-weight: normal; font-size: 20px; text-transform: capitalize; }
+
+div.admonition.cloze { color: var(--admonition-text-color); border-left: 6px solid var(--cloze-main); background-color: var(--cloze-bg); }
+div.admonition.cloze p.admonition-title { color: var(--admonition-text-color); background-color: var(--cloze-title-bg); font-weight: normal; font-size: 20px; text-transform: capitalize; }
+
+div.admonition.shortanswer { color: var(--admonition-text-color); border-left: 6px solid var(--shortanswer-main); background-color: var(--shortanswer-bg); }
+div.admonition.shortanswer p.admonition-title { color: var(--admonition-text-color); background-color: var(--shortanswer-title-bg); font-weight: normal; font-size: 20px; text-transform: capitalize; }
+
+div.admonition.match { color: var(--admonition-text-color); border-left: 6px solid var(--match-main); background-color: var(--match-bg); }
+div.admonition.match p.admonition-title { color: var(--admonition-text-color); background-color: var(--match-title-bg); font-weight: normal; font-size: 20px; text-transform: capitalize; }
+
+/* ========================================== */
+/* Custom Admonition Icons                   */
+/* ========================================== */
+
+.rst-content .admonition-title::before {
+    display: inline-block;
+    margin-right: 1.5em;
+}
+
+/* Circle with Dot Inner / Radio Button Target */
+.admonition.premise .admonition-title::before { content: "\f192"; margin-right: 2em; }
+
+/* Sign-Out / Arrow pointing out of a door */
+.admonition.reasoning .admonition-title::before { content: "\f08b"; margin-right: 2em; }
+
+/* Checkered Flag (Finish/Outcome line) */
+.admonition.outcome .admonition-title::before { content: "\f11e"; margin-right: 2em; }
+
+/* Lightbulb (Idea / Innovation / Pro argument) */
+.admonition.pro .admonition-title::before { content: "\f0eb"; margin-right: 2em; }
+
+/* Check Box Checked + Bulleted List (Multiple Choice Question) */
+.admonition.mcq .admonition-title::before { content: "\f14a  \f03a"; margin-right: 2em; }
+
+/* Pencil Square / Edit Pen (Fill in the blank / Cloze) */
+.admonition.cloze .admonition-title::before { content: "\f044"; margin-right: 2em; }
+
+/* Keyboard (Short Text Input Answer) */
+.admonition.shortanswer .admonition-title::before { content: "\f11c"; margin-right: 2em; }
+
+/* Randomize / Crossing Shuffle Arrows (Matching / Swap) */
+.admonition.match .admonition-title::before { content: "\f074"; margin-right: 2em; }
+
+/* Question Circle / Help Circle Icon */
+.admonition.question .admonition-title::before { content: "\f059"; margin-right: 2em; }
+
+/* ========================================== */
+/* Dropdown Styling                          */
+/* ========================================== */
+
+details.sd-dropdown {
+    border-left: 1px solid var(--dropdown-main);
+    background: var(--dropdown-bg);
+}
+
+details.sd-dropdown > summary.sd-summary-title {
+    background: var(--dropdown-title-bg);
+    color: var(--admonition-text-color);
+}
+
+details.sd-dropdown .sd-summary-content {
+    background: var(--dropdown-bg);
+}
+
+details.sd-dropdown.dropdown-mcq { --dropdown-main: var(--mcq-main); --dropdown-bg: var(--mcq-bg); --dropdown-title-bg: var(--mcq-title-bg); }
+details.sd-dropdown.dropdown-cloze { --dropdown-main: var(--cloze-main); --dropdown-bg: var(--cloze-bg); --dropdown-title-bg: var(--cloze-title-bg); }
+details.sd-dropdown.dropdown-shortanswer { --dropdown-main: var(--shortanswer-main); --dropdown-bg: var(--shortanswer-bg); --dropdown-title-bg: var(--shortanswer-title-bg); }
+details.sd-dropdown.dropdown-match { --dropdown-main: var(--match-main); --dropdown-bg: var(--match-bg); --dropdown-title-bg: var(--match-title-bg); }
+
+details.sd-dropdown.dropdown-premise { --dropdown-main: var(--premise-main); --dropdown-bg: var(--premise-bg); --dropdown-title-bg: var(--premise-title-bg); }
+details.sd-dropdown.dropdown-reasoning { --dropdown-main: var(--reasoning-main); --dropdown-bg: var(--reasoning-bg); --dropdown-title-bg: var(--reasoning-title-bg); }
+details.sd-dropdown.dropdown-outcome { --dropdown-main: var(--outcome-main); --dropdown-bg: var(--outcome-bg); --dropdown-title-bg: var(--outcome-title-bg); }
+details.sd-dropdown.dropdown-pro { --dropdown-main: var(--pro-main); --dropdown-bg: var(--pro-bg); --dropdown-title-bg: var(--pro-title-bg); }
+
+/* ========================================== */
+/* Sphinx Content Formatting                  */
+/* ========================================== */
+
+.pro-answer {
+    background-color: lightyellow !important;
+    padding: 1em;
+    border-radius: 6px;
+    font-family: monospace;
+}
+
+.rst-content p.rubric.rubricsmall {
+    font-size: 12pt;
+    font-weight: bold;
+    margin-top: 1.0em;
+    margin-bottom: 0.4em;
+}
+
+.rst-content p.rubric {
+    font-size: 16pt;
+    font-weight: bold;
+}
