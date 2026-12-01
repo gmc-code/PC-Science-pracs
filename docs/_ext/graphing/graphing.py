@@ -117,6 +117,7 @@ class GraphingDirective(SphinxDirective):
         'show-coordinates': directives.flag,
         'no-solution': directives.flag,
         'no-settings': directives.flag,
+        'no-fullscreen': directives.flag,
     }
 
     def _parse_data(self):
@@ -203,6 +204,7 @@ class GraphingDirective(SphinxDirective):
             'showCoordinates': 'show-coordinates' in self.options,
             'noSolution': 'no-solution' in self.options,
             'noSettings': 'no-settings' in self.options,
+            'noFullscreen': 'no-fullscreen' in self.options,
         }
 
         config_attr = html.escape(json.dumps(config), quote=True)
@@ -227,7 +229,7 @@ def setup(app):
     app.add_js_file('graphing.js')
     app.add_css_file('graphing.css')
     return {
-        'version': '1.2',
+        'version': '1.3',
         'parallel_read_safe': True,
         'parallel_write_safe': True,
     }

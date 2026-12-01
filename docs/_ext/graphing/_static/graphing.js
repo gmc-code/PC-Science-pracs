@@ -118,7 +118,16 @@
       scaleY: null,
       answerShown: false,
       myLine: false,
+      fullscreen: false,     // table + graph filling the screen
+      pseudo: false,         // full screen faked with CSS (no Fullscreen API)
     };
+
+    /* ----- toolbar (full screen button) ----- */
+    const toolbar = htmlEl("div", "graphing-toolbar graphing-noprint");
+    const btnFull = htmlEl("button", "graphing-btn graphing-btn-small graphing-btn-full");
+    btnFull.type = "button";
+    toolbar.appendChild(btnFull);
+    if (!config.noFullscreen) root.appendChild(toolbar);
 
     const layout = htmlEl("div", "graphing-layout");
     root.appendChild(layout);
@@ -426,8 +435,37 @@
     /* ----- drawing ----- */
 
     let svg = null;
+    let titleEl = null;
     let layerLines = null, layerAnswer = null, layerPoints = null;
     let geometry = null;       // margins etc. in mm
+
+    // Normally the paper is true size (sized in mm). In full screen it is
+    // scaled to fill the space beside the table, so points are easier to place.
+    function setGraphScale(unit, factor) {
+      const g = geometry;
+      svg.style.width = g.totalW * factor + unit;
+      svg.style.height = g.totalH * factor + unit;
+      if (titleEl) {
+        titleEl.style.width = g.totalW * factor + unit;
+        titleEl.style.paddingLeft = g.left * factor + unit;
+        titleEl.style.paddingRight = g.right * factor + unit;
+      }
+    }
+
+    function sizeGraph() {
+      if (!svg || !geometry) return;
+      if (!state.fullscreen) {
+        setGraphScale("mm", 1);
+        return;
+      }
+      const availW = svgWrap.clientWidth;
+      // the title wraps differently at each width, so size it first, then measure
+      setGraphScale("px", availW / geometry.totalW);
+      const titleH = titleEl ? titleEl.offsetHeight : 0;
+      const availH = svgWrap.clientHeight - titleH - 2;
+      const pxPerMm = Math.max(1, Math.min(availW / geometry.totalW, availH / geometry.totalH));
+      setGraphScale("px", pxPerMm);
+    }
 
     const toX = x => geometry.left + ((x - state.scaleX.lo) / state.scaleX.step) * 10;
     const toY = y => geometry.top + geometry.plotH - ((y - state.scaleY.lo) / state.scaleY.step) * 10;
@@ -454,16 +492,16 @@
       };
       const totalW = geometry.left + plotW + geometry.right;
       const totalH = geometry.top + plotH + geometry.bottom;
+      geometry.totalW = totalW;
+      geometry.totalH = totalH;
       const left = geometry.left, top = geometry.top;
 
       svgWrap.textContent = "";
 
       // title sits immediately above the graph paper, centred on the grid
+      titleEl = null;
       if (title) {
-        const titleEl = htmlEl("div", "graphing-graph-title", title);
-        titleEl.style.width = totalW + "mm";
-        titleEl.style.paddingLeft = geometry.left + "mm";
-        titleEl.style.paddingRight = geometry.right + "mm";
+        titleEl = htmlEl("div", "graphing-graph-title", title);
         svgWrap.appendChild(titleEl);
       }
       svg = svgEl("svg", {
@@ -472,8 +510,7 @@
         role: "img",
         "aria-label": "Graph paper" + (title ? ": " + title : ""),
       }, svgWrap);
-      svg.style.width = totalW + "mm";
-      svg.style.height = totalH + "mm";
+      sizeGraph();
 
       svgEl("rect", { x: 0, y: 0, width: totalW, height: totalH, class: "graphing-bg" }, svg);
 
@@ -825,9 +862,84 @@
     }
 
     btnPrint.addEventListener("click", () => {
-      startPrintMode();
-      window.print();
+      const print = () => { startPrintMode(); window.print(); };
+      if (state.fullscreen) {             // print the true-size page, not the big one
+        exitFullscreen();
+        setTimeout(print, 400);
+      } else {
+        print();
+      }
     });
+
+    /* ----- full screen: table and graph side by side, filling the screen ----- */
+
+    const ICON_EXPAND = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 6V1.5H6M10 1.5h4.5V6M14.5 10v4.5H10M6 14.5H1.5V10"/></svg>';
+    const ICON_SHRINK = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 1.5V6H1.5M14.5 6H10V1.5M10 14.5V10h4.5M1.5 10H6v4.5"/></svg>';
+
+    function fullscreenElement() {
+      return document.fullscreenElement || document.webkitFullscreenElement || null;
+    }
+
+    function setFullscreen(on) {
+      state.fullscreen = on;
+      root.classList.toggle("graphing-is-fullscreen", on);
+      root.classList.toggle("graphing-is-pseudo", on && state.pseudo);
+      document.documentElement.classList.toggle("graphing-fs-lock", on && state.pseudo);
+      btnFull.innerHTML = (on ? ICON_SHRINK + "<span>Exit full screen</span>"
+        : ICON_EXPAND + "<span>Full screen</span>");
+      btnFull.setAttribute("aria-pressed", on ? "true" : "false");
+      btnFull.title = on ? "Back to the normal page (Esc)" : "Show the table and graph filling the screen";
+      requestAnimationFrame(sizeGraph);
+    }
+
+    function enterPseudo() {
+      state.pseudo = true;
+      setFullscreen(true);
+    }
+
+    function enterFullscreen() {
+      const request = root.requestFullscreen || root.webkitRequestFullscreen;
+      if (!request) { enterPseudo(); return; }
+      try {
+        const result = request.call(root);
+        if (result && result.catch) result.catch(enterPseudo);
+      } catch (error) {
+        enterPseudo();
+      }
+    }
+
+    function exitFullscreen() {
+      if (fullscreenElement() === root) {
+        (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+      } else if (state.pseudo) {
+        state.pseudo = false;
+        setFullscreen(false);
+      }
+    }
+
+    btnFull.addEventListener("click", () => {
+      if (state.fullscreen) exitFullscreen();
+      else enterFullscreen();
+    });
+
+    function onFullscreenChange() {
+      if (state.pseudo) return;
+      const on = fullscreenElement() === root;
+      if (on !== state.fullscreen) setFullscreen(on);
+    }
+    document.addEventListener("fullscreenchange", onFullscreenChange);
+    document.addEventListener("webkitfullscreenchange", onFullscreenChange);
+
+    // Esc leaves the CSS version too (the browser handles it for the real one)
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape" && state.pseudo && state.fullscreen) exitFullscreen();
+    });
+
+    window.addEventListener("resize", () => {
+      if (state.fullscreen) sizeGraph();
+    });
+
+    setFullscreen(false);
     root._graphingStartPrint = startPrintMode;     // used by tests
 
     /* ----- settings ----- */
