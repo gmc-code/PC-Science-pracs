@@ -407,3 +407,103 @@
 .multichoice-toggle-wrapper input[type="checkbox"]:disabled {
   cursor: not-allowed;
 }
+
+/* ---------- Full screen ---------- */
+.multichoice-fs-toolbar {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.35rem;
+  margin: 0 0 0.4rem 0;
+}
+
+.multichoice-fs-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.2;
+  padding: 0.2rem 0.6rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #334155;
+  cursor: pointer;
+}
+
+.multichoice-fs-btn:hover:not(:disabled) {
+  background: #f8fafc;
+  border-color: #94a3b8;
+}
+
+.multichoice-fs-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.multichoice-fs-btn svg {
+  width: 0.9rem;
+  height: 0.9rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* A− / A+ only appear in full screen */
+.multichoice-fs-zoom {
+  display: none;
+}
+
+.multichoice-is-fullscreen .multichoice-fs-zoom {
+  display: inline-flex;
+}
+
+/* the block fills the screen and scrolls itself */
+.multichoice-is-fullscreen {
+  background-color: #ffffff;
+}
+
+.multichoice-block.multichoice-is-fullscreen {
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 1rem 3vw 2rem 3vw;
+  border-radius: 0;
+  overflow: auto;
+}
+
+/* everything except the toolbar is enlarged by A− / A+ */
+.multichoice-is-fullscreen > :not(.multichoice-fs-toolbar) {
+  zoom: var(--multichoice-fs-zoom, 1.25);
+}
+
+.multichoice-is-fullscreen .multichoice-fs-toolbar {
+  position: sticky;
+  top: -1rem;
+  z-index: 5;
+  padding: 0.4rem 0;
+  background: inherit;
+}
+
+/* no Fullscreen API (e.g. iPhone): cover the window instead */
+.multichoice-block.multichoice-is-pseudo {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  width: auto;
+  height: auto;
+}
+
+html.rtd-fs-lock,
+html.rtd-fs-lock body {
+  overflow: hidden;
+}
+
+@media print {
+  .multichoice-fs-toolbar { display: none !important; }
+}

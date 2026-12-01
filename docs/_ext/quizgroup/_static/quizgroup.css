@@ -297,3 +297,107 @@
   background-color: #f8d7da !important;
   border-left: 4px solid #dc3545;
 }
+
+/* ---------- Full screen ---------- */
+.quizgroup-fs-toolbar {
+  display: flex;
+  justify-content: flex-end;
+  flex: 0 0 auto;
+  order: -1;
+  box-sizing: border-box;
+  width: 100%;
+  gap: 0.35rem;
+  margin: 0 0 0.4rem 0;
+}
+
+.quizgroup-fs-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.2;
+  padding: 0.2rem 0.6rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #334155;
+  cursor: pointer;
+}
+
+.quizgroup-fs-btn:hover:not(:disabled) {
+  background: #f8fafc;
+  border-color: #94a3b8;
+}
+
+.quizgroup-fs-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.quizgroup-fs-btn svg {
+  width: 0.9rem;
+  height: 0.9rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* A− / A+ only appear in full screen */
+.quizgroup-fs-zoom {
+  display: none;
+}
+
+.quizgroup-is-fullscreen .quizgroup-fs-zoom {
+  display: inline-flex;
+}
+
+/* the block fills the screen and scrolls itself */
+.quizgroup-is-fullscreen {
+  background-color: #ffffff;
+}
+
+.quizgroup-is-fullscreen.quizgroup-is-fullscreen {
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 1rem 3vw 2rem 3vw;
+  border-radius: 0;
+  overflow: auto;
+}
+
+/* everything except the toolbar is enlarged by A− / A+ */
+.quizgroup-is-fullscreen > :not(.quizgroup-fs-toolbar) {
+  zoom: var(--quizgroup-fs-zoom, 1.25);
+}
+
+.quizgroup-is-fullscreen .quizgroup-fs-toolbar {
+  position: sticky;
+  top: -1rem;
+  z-index: 5;
+  padding: 0.4rem 0;
+  background: inherit;
+}
+
+/* no Fullscreen API (e.g. iPhone): cover the window instead */
+.quizgroup-is-pseudo.quizgroup-is-pseudo {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  width: auto;
+  height: auto;
+}
+
+html.rtd-fs-lock,
+html.rtd-fs-lock body {
+  overflow: hidden;
+}
+
+@media print {
+  .quizgroup-fs-toolbar { display: none !important; }
+}
