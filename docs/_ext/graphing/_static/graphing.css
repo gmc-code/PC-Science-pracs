@@ -484,6 +484,33 @@ html.graphing-fs-lock body {
   text-align: center;
 }
 
+/* activitygroup questions shown under the table while in full screen */
+.graphing-fs-questions {
+  margin-top: 1rem;
+  padding-top: 0.8rem;
+  border-top: 2px dashed #c7d2fe;
+  white-space: normal;
+}
+
+.graphing-fs-questions .activitygroup-lock-notice {
+  margin: 0 0 0.8rem 0;
+}
+
+.graphing-fs-questions .activitygroup-questions {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.graphing-fs-questions.graphing-fs-locked .activitygroup-questions {
+  display: none;
+}
+
+/* the questions' own full screen buttons would fight with this one */
+.graphing-fs-questions [class$="-fs-toolbar"] {
+  display: none !important;
+}
+
 /* tall, narrow screens: table above the graph */
 @media (max-aspect-ratio: 1/1) {
   .graphing-is-fullscreen .graphing-layout {

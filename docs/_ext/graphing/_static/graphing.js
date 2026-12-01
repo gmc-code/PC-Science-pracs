@@ -880,8 +880,63 @@
       return document.fullscreenElement || document.webkitFullscreenElement || null;
     }
 
+    /* Inside an activitygroup the questions about the graph are outside this
+       block, so full screen would hide them. While in full screen they are
+       moved under the results table (and moved back afterwards), keeping the
+       group's locked / unlocked state. */
+    let borrowed = null;
+
+    function borrowQuestions() {
+      const group = root.closest(".activitygroup-block");
+      if (!group || borrowed) return;
+      const parts = [":scope > .activitygroup-lock-notice", ":scope > .activitygroup-questions"]
+        .map(selector => group.querySelector(selector))
+        .filter(Boolean);
+      if (!parts.some(part => part.classList.contains("activitygroup-questions"))) return;
+
+      const slot = htmlEl("div", "graphing-fs-questions");
+      const markers = parts.map(part => {
+        const marker = document.createComment("graphing-fullscreen");
+        part.parentNode.insertBefore(marker, part);
+        slot.appendChild(part);
+        return marker;
+      });
+      tablePanel.appendChild(slot);
+
+      // the group hides locked questions with a child selector, which no
+      // longer matches once they are moved, so copy its state onto the slot
+      const syncLock = () => {
+        const locked = group.classList.contains("activitygroup-locked");
+        const wasLocked = slot.classList.contains("graphing-fs-locked");
+        slot.classList.toggle("graphing-fs-locked", locked);
+        if (wasLocked && !locked) {
+          slot.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }
+      };
+      const observer = new MutationObserver(syncLock);
+      observer.observe(group, { attributes: true, attributeFilter: ["class"] });
+      syncLock();
+      borrowed = { parts: parts, markers: markers, slot: slot, observer: observer };
+    }
+
+    function returnQuestions() {
+      if (!borrowed) return;
+      borrowed.observer.disconnect();
+      borrowed.parts.forEach((part, i) => {
+        const marker = borrowed.markers[i];
+        if (marker.parentNode) {
+          marker.parentNode.insertBefore(part, marker);
+          marker.remove();
+        }
+      });
+      borrowed.slot.remove();
+      borrowed = null;
+    }
+
     function setFullscreen(on) {
       state.fullscreen = on;
+      if (on) borrowQuestions();
+      else returnQuestions();
       root.classList.toggle("graphing-is-fullscreen", on);
       root.classList.toggle("graphing-is-pseudo", on && state.pseudo);
       document.documentElement.classList.toggle("graphing-fs-lock", on && state.pseudo);
