@@ -6,7 +6,7 @@ Aims: Nominalisation
 
 | A student is investigating how the amount of light affects how tall a plant grows.
 | To write a scientific aim, the everyday description, that uses verbs such as “affects” and “grows”, are converted into noun phrases (nominalisation), which represent measurable variables.
-| This proccess of conversion results in an aim: To investigate the effect of light intensity on plant height.
+| This process of conversion results in an aim: To investigate the effect of light intensity on plant height.
 
 ----
 
@@ -45,246 +45,148 @@ Key Patterns
 
 ----
 
-.. admonition:: Multiple-Choice Questions
-    :class: mcq
+Multiple-Choice Questions
+-------------------------
 
-    Choose the best answer for each question.
+Choose the best answer for each question.
 
-    .. tab-set::
-        :sync-group: set1
+.. mcqgroup::
+    :show_instant_feedback:
 
-        .. tab-item:: Q1
-            :sync: q1
+    .. multichoice::
 
-            A student writes “how fast the reaction happens” in an investigation. What is the best scientific variable wording?
+        A student writes “how fast the reaction happens” in an investigation. What is the best scientific variable wording?
 
-            | a. reaction speed
-            | b. rate of reaction
-            | c. reaction time taken
-            | d. reaction amount
+        [ ] reaction speed | Not quite. “Speed” is everyday wording; reactions are described by a rate.
+        [x] rate of reaction | Correct. “How fast” becomes a rate variable.
+        [ ] reaction time taken | Not quite. Time taken answers “how long”, not “how fast”.
+        [ ] reaction amount | Not quite. An amount answers “how much”.
 
-        .. tab-item:: Q2
-            :sync: q2
+    .. multichoice::
 
-            A student states the aim as “how far the object moves”. What is the most appropriate scientific variable?
+        A student states the aim as “how far the object moves”. What is the most appropriate scientific variable?
 
-            | a. distance travelled
-            | b. movement speed
-            | c. displacement force
-            | d. motion rate
+        [x] distance travelled | Correct. “How far” becomes distance travelled.
+        [ ] movement speed | Not quite. Speed answers “how fast”.
+        [ ] displacement force | Not quite. A force is not a distance.
+        [ ] motion rate | Not quite. A rate answers “how fast”.
 
-        .. tab-item:: Q3
-            :sync: q3
+    .. multichoice::
 
-            The phrase “how long it takes for the ice to melt” is best rewritten as:
+        The phrase “how long it takes for the ice to melt” is best rewritten as:
 
-            | a. melting amount
-            | b. time taken for melting
-            | c. melting rate
-            | d. ice temperature
+        [ ] melting amount | Not quite. An amount answers “how much”.
+        [x] time taken for melting | Correct. “How long” becomes time taken.
+        [ ] melting rate | Not quite. A rate answers “how quickly”.
+        [ ] ice temperature | Not quite. Temperature answers “how hot or cold”.
 
-        .. tab-item:: Q4
-            :sync: q4
+    .. multichoice::
 
-            A student writes “how much water is used in the experiment”. What is the best scientific variable wording?
+        A student writes “how much water is used in the experiment”. What is the best scientific variable wording?
 
-            | a. water mass
-            | b. water temperature
-            | c. volume of water
-            | d. water pressure
+        [ ] water mass | Not quite. Liquids are usually measured by volume.
+        [ ] water temperature | Not quite. Temperature answers “how hot”.
+        [x] volume of water | Correct. “How much” liquid becomes volume.
+        [ ] water pressure | Not quite. Pressure is a different property.
 
-        .. tab-item:: Q5
-            :sync: q5
+    .. multichoice::
 
-            The phrase “how quickly soil is washed away” is best expressed as:
+        The phrase “how quickly soil is washed away” is best expressed as:
 
-            | a. soil amount
-            | b. rate of erosion
-            | c. soil mass loss
-            | d. erosion force
+        [ ] soil amount | Not quite. “How quickly” needs a rate.
+        [x] rate of erosion | Correct. Washing soil away is erosion, and “how quickly” becomes a rate.
+        [ ] soil mass loss | Not quite. This is an amount, not how quickly it happens.
+        [ ] erosion force | Not quite. A force does not describe how quickly something happens.
 
-        .. tab-item:: Q6
-            :sync: q6
+    .. multichoice::
 
-            A student writes “how bright the light is”. What is the most appropriate scientific variable?
+        A student writes “how bright the light is”. What is the most appropriate scientific variable?
 
-            | a. light colour
-            | b. light intensity
-            | c. brightness speed
-            | d. illumination time
+        [ ] light colour | Not quite. Colour is not brightness.
+        [x] light intensity | Correct. “How bright” becomes light intensity.
+        [ ] brightness speed | Not quite. Brightness has no speed.
+        [ ] illumination time | Not quite. Time answers “how long”.
 
-        .. tab-item:: Q7
-            :sync: q7
+    .. multichoice::
 
-            The phrase “how much electricity flows through a circuit” refers to:
+        The phrase “how much electricity flows through a circuit” refers to:
 
-            | a. voltage
-            | b. resistance
-            | c. current
-            | d. power
+        [ ] voltage | Not quite. Voltage is the push that makes electricity flow.
+        [ ] resistance | Not quite. Resistance slows the flow.
+        [x] current | Correct. The flow of electricity is the current.
+        [ ] power | Not quite. Power is how quickly energy is transferred.
 
-        .. tab-item:: Q8
-            :sync: q8
+    .. multichoice::
 
-            A student writes “how tall the plant grows”. What is the best scientific variable wording?
+        A student writes “how tall the plant grows”. What is the best scientific variable wording?
 
-            | a. plant size rate
-            | b. plant height
-            | c. plant growth force
-            | d. plant extension speed
+        [ ] plant size rate | Not quite. “How tall” is a size, not a rate.
+        [x] plant height | Correct. “How tall” becomes height.
+        [ ] plant growth force | Not quite. Growth is not measured as a force.
+        [ ] plant extension speed | Not quite. Speed answers “how fast”.
 
-        .. tab-item:: Q9
-            :sync: q9
+    .. multichoice::
 
-            A student writes the aim as “to investigate how fast the temperature changes when heating water”. What is the best scientific variable?
+        A student writes the aim as “to investigate how fast the temperature changes when heating water”. What is the best scientific variable?
 
-            | a. temperature of water
-            | b. heat of water
-            | c. rate of temperature change
-            | d. time taken
+        [ ] temperature of water | Not quite. This leaves out “how fast it changes”.
+        [ ] heat of water | Not quite. “Heat” is not the measured variable here.
+        [x] rate of temperature change | Correct. “How fast it changes” becomes a rate of change.
+        [ ] time taken | Not quite. Time taken answers “how long”.
 
-        .. tab-item:: Q10
-            :sync: q10
+    .. multichoice::
 
-            In an experiment, a student records “how much salt dissolves in water”. Which is the most appropriate variable?
+        In an experiment, a student records “how much salt dissolves in water”. Which is the most appropriate variable?
 
-            | a. solubility
-            | b. mass of salt dissolved
-            | c. volume of salt
-            | d. rate of dissolving
+        [ ] solubility | Not quite. Solubility is a general property, not what was measured.
+        [x] mass of salt dissolved | Correct. “How much” solid becomes mass.
+        [ ] volume of salt | Not quite. Solids are usually measured by mass.
+        [ ] rate of dissolving | Not quite. A rate answers “how quickly”.
 
-        .. tab-item:: Q11
-            :sync: q11
+    .. multichoice::
 
-            A student writes “how quickly a metal rod expands when heated”. What is the correct scientific variable?
+        A student writes “how quickly a metal rod expands when heated”. What is the correct scientific variable?
 
-            | a. length of rod
-            | b. expansion of rod
-            | c. rate of expansion
-            | d. temperature of rod
+        [ ] length of rod | Not quite. This leaves out “how quickly”.
+        [ ] expansion of rod | Not quite. This is the amount it expands, not how quickly.
+        [x] rate of expansion | Correct. “How quickly” becomes a rate.
+        [ ] temperature of rod | Not quite. Temperature answers “how hot”.
 
-        .. tab-item:: Q12
-            :sync: q12
+    .. multichoice::
 
-            The phrase “how much gas is produced in 30 seconds” should be written as:
+        The phrase “how much gas is produced in 30 seconds” should be written as:
 
-            | a. gas production
-            | b. rate of gas production
-            | c. volume of gas produced
-            | d. gas speed
+        [ ] gas production | Not quite. This is not a measurable quantity.
+        [ ] rate of gas production | Not quite. The question asks how much in a fixed time, so it is an amount.
+        [x] volume of gas produced | Correct. “How much” gas becomes volume.
+        [ ] gas speed | Not quite. Speed answers “how fast”.
 
-        .. tab-item:: Q13
-            :sync: q13
+    .. multichoice::
 
-            A student writes “how strong the magnet is” in an investigation. What is the most appropriate scientific variable?
+        A student writes “how strong the magnet is” in an investigation. What is the most appropriate scientific variable?
 
-            | a. magnetic force
-            | b. magnet strength rate
-            | c. magnet size
-            | d. magnetic energy
+        [x] magnetic force | Correct. A magnet’s strength is measured by its force.
+        [ ] magnet strength rate | Not quite. “How strong” is not a rate.
+        [ ] magnet size | Not quite. Size is not strength.
+        [ ] magnetic energy | Not quite. Strength is measured as a force.
 
-        .. tab-item:: Q14
-            :sync: q14
+    .. multichoice::
 
-            The phrase “how quickly the pendulum slows down” is best expressed as:
+        The phrase “how quickly the pendulum slows down” is best expressed as:
 
-            | a. speed of pendulum
-            | b. time taken
-            | c. rate of change of speed
-            | d. pendulum force
+        [ ] speed of pendulum | Not quite. This leaves out how quickly the speed changes.
+        [ ] time taken | Not quite. Time taken answers “how long”.
+        [x] rate of change of speed | Correct. “How quickly it slows” becomes a rate of change of speed.
+        [ ] pendulum force | Not quite. A force does not describe slowing down over time.
 
-        .. tab-item:: Q15
-            :sync: q15
+    .. multichoice::
 
-            A student writes “how much the spring stretches when different weights are added”. What is the best scientific variable?
+        A student writes “how much the spring stretches when different weights are added”. What is the best scientific variable?
 
-            | a. spring force
-            | b. extension of the spring
-            | c. spring length rate
-            | d. weight of spring
-
-
-    .. dropdown:: Reveal Answer Key
-        :icon: check-circle
-        :class-container: dropdown-mcq
-
-        .. tab-set::
-            :sync-group: set1
-
-            .. tab-item:: Q1
-                :sync: q1
-
-                b — rate of reaction
-
-            .. tab-item:: Q2
-                :sync: q2
-
-                a — distance travelled
-
-            .. tab-item:: Q3
-                :sync: q3
-
-                b — time taken for melting
-
-            .. tab-item:: Q4
-                :sync: q4
-
-                c — volume of water
-
-            .. tab-item:: Q5
-                :sync: q5
-
-                b — rate of erosion
-
-            .. tab-item:: Q6
-                :sync: q6
-
-                b — light intensity
-
-            .. tab-item:: Q7
-                :sync: q7
-
-                c — current
-
-            .. tab-item:: Q8
-                :sync: q8
-
-                b — plant height
-
-            .. tab-item:: Q9
-                :sync: q9
-
-                c — rate of temperature change
-
-            .. tab-item:: Q10
-                :sync: q10
-
-                b — mass of salt dissolved
-
-            .. tab-item:: Q11
-                :sync: q11
-
-                c — rate of expansion
-
-            .. tab-item:: Q12
-                :sync: q12
-
-                c — volume of gas produced
-
-            .. tab-item:: Q13
-                :sync: q13
-
-                a — magnetic force
-
-            .. tab-item:: Q14
-                :sync: q14
-
-                c — rate of change of speed
-
-            .. tab-item:: Q15
-                :sync: q15
-
-                b — extension of the spring
+        [ ] spring force | Not quite. The force comes from the weights; the stretch is measured.
+        [x] extension of the spring | Correct. “How much it stretches” becomes extension.
+        [ ] spring length rate | Not quite. “How much” is not a rate.
+        [ ] weight of spring | Not quite. The spring’s own weight is not being measured.
 
 ----
 
@@ -397,168 +299,42 @@ This term indicates a measure of how quickly or slowly something happens in rela
 
 ----
 
-.. admonition:: Matching Scientific Variables
-    :class: match
+Matching Scientific Variables
+-----------------------------
 
-    Match each informal description to the correct scientific variable.
+Match each informal description to the correct scientific variable.
 
-    .. tab-set::
-        :sync-group: set1
+.. clozegroup::
+    :show-instant-feedback:
 
-        .. tab-item:: Q1
-            :sync: q1
+    .. cloze::
+        :instructions: Drag the correct scientific variable next to each student wording.
 
-            Match each **student wording** to the correct **scientific variable**.
+        how loud it is        →  @@sound intensity@@
+        how far it goes       →  @@distance travelled@@
+        how quickly it melts  →  @@rate of melting@@
+        how long it takes     →  @@time taken@@
 
-            **Options:**
-            (A) time taken, (B) sound intensity, (C) distance travelled, (D) rate of melting
+    .. cloze::
+        :instructions: Drag the correct scientific variable next to each student wording.
 
-            .. list-table::
-                :header-rows: 1
-                :widths: 15 45 40
+        how fast the plant grows  →  @@growth rate of the plant@@
+        how tall the plant grows  →  @@height of the plant@@
+        how hot the water is      →  @@temperature of water@@
+        how much water            →  @@volume of water@@
 
-                * - No.
-                  - Student wording
-                  - Scientific variable
-                * - 1.1
-                  - how loud it is
-                  - [_______________]
-                * - 1.2
-                  - how far it goes
-                  - [_______________]
-                * - 1.3
-                  - how quickly it melts
-                  - [_______________]
-                * - 1.4
-                  - how long it takes
-                  - [_______________]
+    .. cloze::
+        :instructions: Drag the correct scientific variable next to each student wording.
 
-        .. tab-item:: Q2
-            :sync: q2
+        how quickly soil is washed away  →  @@rate of erosion@@
+        how much friction there is       →  @@frictional force@@
+        how high or low the sound is     →  @@pitch of sound@@
+        how much electricity flows       →  @@current@@
 
-            Match each **student wording** to the correct **scientific variable**.
+    .. cloze::
+        :instructions: Drag the correct scientific variable next to each student wording.
 
-            **Options:**
-            (A) volume of water, (B) growth rate of the plant, (C) temperature of water, (D) height of the plant
-
-            .. list-table::
-                :header-rows: 1
-                :widths: 15 45 40
-
-                * - No.
-                  - Student wording
-                  - Scientific variable
-                * - 2.1
-                  - how fast the plant grows
-                  - [_______________]
-                * - 2.2
-                  - how tall the plant grows
-                  - [_______________]
-                * - 2.3
-                  - how hot the water is
-                  - [_______________]
-                * - 2.4
-                  - how much water
-                  - [_______________]
-
-        .. tab-item:: Q3
-            :sync: q3
-
-            Match each **student wording** to the correct **scientific variable**.
-
-            **Options:**
-            (A) pitch of sound, (B) current, (C) frictional force, (D) rate of erosion
-
-            .. list-table::
-                :header-rows: 1
-                :widths: 15 45 40
-
-                * - No.
-                  - Student wording
-                  - Scientific variable
-                * - 3.1
-                  - how quickly soil is washed away
-                  - [_______________]
-                * - 3.2
-                  - how much friction there is
-                  - [_______________]
-                * - 3.3
-                  - how high or low the sound is
-                  - [_______________]
-                * - 3.4
-                  - how much electricity flows
-                  - [_______________]
-
-        .. tab-item:: Q4
-            :sync: q4
-
-            Match each **student wording** to the correct **scientific variable**.
-
-            **Options:**
-            (A) rate of melting, (B) time taken, (C) light intensity, (D) mass of ice
-
-            .. list-table::
-                :header-rows: 1
-                :widths: 15 45 40
-
-                * - No.
-                  - Student wording
-                  - Scientific variable
-                * - 4.1
-                  - how quickly it melts
-                  - [_______________]
-                * - 4.2
-                  - how long it takes
-                  - [_______________]
-                * - 4.3
-                  - how bright it is
-                  - [_______________]
-                * - 4.4
-                  - how much ice
-                  - [_______________]
-
-
-    .. dropdown:: Reveal Answer Key
-        :icon: check-circle
-        :class-container: dropdown-match
-
-        .. tab-set::
-            :sync-group: set1
-
-            .. tab-item:: Q1
-                :sync: q1
-
-                | **Answers:**
-                | 1.1 (B) sound intensity;
-                | 1.2 (C) distance travelled;
-                | 1.3 (D) rate of melting;
-                | 1.4 (A) time taken.
-
-            .. tab-item:: Q2
-                :sync: q2
-
-                | **Answers:**
-                | 2.1 (B) growth rate of the plant;
-                | 2.2 (D) height of the plant;
-                | 2.3 (C) temperature of water;
-                | 2.4 (A) volume of water.
-
-            .. tab-item:: Q3
-                :sync: q3
-
-                | **Answers:**
-                | 3.1 (D) rate of erosion;
-                | 3.2 (C) frictional force;
-                | 3.3 (A) pitch of sound;
-                | 3.4 (B) current.
-
-            .. tab-item:: Q4
-                :sync: q4
-
-                | **Answers:**
-                | 4.1 (A) rate of melting;
-                | 4.2 (B) time taken;
-                | 4.3 (C) light intensity;
-                | 4.4 (D) mass of ice.
-
-
+        how quickly it melts  →  @@rate of melting@@
+        how long it takes     →  @@time taken@@
+        how bright it is      →  @@light intensity@@
+        how much ice          →  @@mass of ice@@

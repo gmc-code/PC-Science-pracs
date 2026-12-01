@@ -3,7 +3,7 @@ Graphing Skills
 ====================================================
 
 | A line graph shows how the **dependent variable (DV)** changes when the **independent variable (IV)** is changed.
-| Read these key ideas before you start the graphing levels.
+| Read these key ideas before starting the graphing levels.
 
 Key ideas
 ----------------------------------------------------
@@ -15,9 +15,9 @@ Key ideas
    * - Part of the graph
      - What to do
    * - Horizontal axis (x-axis)
-     - The **independent variable** — the variable you change. Label it with its name and unit, e.g. Mass added (g).
+     - The **independent variable** — the variable that is changed. Label it with its name and unit, e.g. Mass added (g).
    * - Vertical axis (y-axis)
-     - The **dependent variable** — the variable you measure. Label it with its name and unit, e.g. Extension (cm).
+     - The **dependent variable** — the variable that is measured. Label it with its name and unit, e.g. Extension (cm).
    * - Scale
      - Each cm on an axis must be worth the **same amount**. Choose 1, 2 or 5 (or 10, 20, 50 …) per cm so the small divisions are easy to read.
    * - Plotting
@@ -61,8 +61,8 @@ Practise the key ideas
 
 .. cloze::
 
-    #. The variable you change is the @@independent|dependent@@ variable and it goes on the @@horizontal|vertical@@ axis.
-    #. The variable you measure is the @@dependent|independent@@ variable and it goes on the @@vertical|horizontal@@ axis.
+    #. The variable that is changed is the @@independent|dependent@@ variable and it goes on the @@horizontal|vertical@@ axis.
+    #. The variable that is measured is the @@dependent|independent@@ variable and it goes on the @@vertical|horizontal@@ axis.
     #. Every cm on an axis must be worth the @@same|different@@ amount.
     #. A straight-line graph shows a @@linear|non-linear@@ relationship.
     #. A straight line that passes through the @@origin|middle@@ shows that the variables are directly @@proportional|opposite@@.

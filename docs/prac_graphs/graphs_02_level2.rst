@@ -32,6 +32,7 @@ Graph 2.1: A spring with a starting length
         :iv-unit: g
         :dv: Length of spring
         :dv-unit: cm
+        :height: 9
 
         0, 10.0
         50, 11.5
@@ -54,6 +55,11 @@ Graph 2.1: A spring with a starting length
 
         [x] No | Correct. The line is straight but it does not pass through the origin. 100 g gives 13.0 cm, but 200 g gives 16.0 cm, not 26.0 cm.
         [ ] Yes | Incorrect. Directly proportional graphs must pass through the origin.
+
+    .. cloze::
+        :instructions: Complete the trend statement using the first and last rows of the results table.
+
+        As the mass added increases from 0 g to 250 g, the length of the spring @@increases|decreases@@ from @@10.0@@ cm to @@17.5@@ cm.
 
     .. cloze::
 
@@ -82,6 +88,7 @@ Graph 2.2: Mass and volume of aluminium
         :dv: Mass
         :dv-unit: g
         :line: bestfit
+        :height: 8
 
         10, 27
         20, 54
@@ -96,6 +103,11 @@ Graph 2.2: Mass and volume of aluminium
         [x] Between the 52 g and 56 g lines | Correct. 54 g is halfway between two small divisions.
         [ ] On the 54 g line | Incorrect. With 4 g per small division, the lines are at 52 g and 56 g.
         [ ] On the 50 g line | Incorrect. Each small division is 4 g, so count up carefully from 40 g.
+
+    .. cloze::
+        :instructions: Complete the trend statement using the first and last rows of the results table.
+
+        As the volume increases from 10 cm³ to 50 cm³, the mass @@increases|decreases@@ from @@27@@ g to @@135@@ g.
 
     .. cloze::
 
@@ -125,6 +137,7 @@ Graph 2.3: Voltage and current for a resistor
         :dv: Current
         :dv-unit: A
         :line: bestfit
+        :height: 10
 
         0, 0
         1.5, 0.10
@@ -148,6 +161,11 @@ Graph 2.3: Voltage and current for a resistor
         [x] 0.01 A | Correct. 0.05 A ÷ 5 small divisions = 0.01 A.
         [ ] 0.05 A | Incorrect. That is the value of a whole cm.
         [ ] 0.1 A | Incorrect. That is the value of 2 cm.
+
+    .. cloze::
+        :instructions: Complete the trend statement using the first and last rows of the results table.
+
+        As the voltage increases from 0 V to 7.5 V, the current @@increases|decreases@@ from @@0@@ A to @@0.50@@ A.
 
     .. cloze::
 
@@ -179,6 +197,7 @@ Graph 2.4: Heating water
         :dv-unit: °C
         :line: bestfit
         :zero: x
+        :height: 9
 
         0, 22
         1, 29
@@ -195,6 +214,11 @@ Graph 2.4: Heating water
         [x] All the temperatures are above 20 °C, so starting at 20 °C spreads the points out | Correct. The graph uses more of the paper, so it is easier to read.
         [ ] Water cannot be colder than 20 °C | Incorrect. Water can be much colder than 20 °C.
         [ ] It is a mistake | Incorrect. An axis does not have to start at 0 if the data starts well above 0.
+
+    .. cloze::
+        :instructions: Complete the trend statement using the first and last rows of the results table.
+
+        As the time increases from 0 min to 6 min, the temperature @@increases|decreases@@ from @@22@@ °C to @@65@@ °C.
 
     .. cloze::
 

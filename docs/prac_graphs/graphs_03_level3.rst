@@ -32,6 +32,7 @@ Graph 3.1: A cooling cup of water
         :dv: Temperature
         :dv-unit: °C
         :zero: x
+        :height: 10
 
         0, 80
         2, 64
@@ -57,6 +58,11 @@ Graph 3.1: A cooling cup of water
         [x] The water gets closer to room temperature, so less heat is transferred | Correct. Heat transfer is fastest when the temperature difference is biggest.
         [ ] The thermometer stops working | Incorrect. The readings are still changing.
         [ ] The water starts to boil | Incorrect. The water is cooling, not heating.
+
+    .. cloze::
+        :instructions: Complete the trend statement using the first and last rows of the results table.
+
+        As the time increases from 0 min to 14 min, the temperature @@decreases|increases@@ from @@80@@ °C to @@30@@ °C.
 
     .. cloze::
 
@@ -85,6 +91,7 @@ Graph 3.2: Dissolving sugar
         :iv-unit: °C
         :dv: Mass of sugar dissolved
         :dv-unit: g
+        :height: 10
 
         0, 179
         20, 204
@@ -108,6 +115,11 @@ Graph 3.2: Dissolving sugar
         [x] Saturated | Correct. A saturated solution holds the greatest amount of solute it can at that temperature.
         [ ] Dilute | Incorrect. A dilute solution has only a little solute dissolved.
         [ ] Insoluble | Incorrect. Insoluble means the substance does not dissolve at all.
+
+    .. cloze::
+        :instructions: Complete the trend statement using the first and last rows of the results table.
+
+        As the water temperature increases from 0 °C to 100 °C, the mass of sugar dissolved @@increases|decreases@@ from @@179@@ g to @@487@@ g.
 
     .. cloze::
 
@@ -135,6 +147,7 @@ Graph 3.3: Pendulum length
         :iv-unit: cm
         :dv: Time for 10 swings
         :dv-unit: s
+        :height: 11
 
         10, 6.3
         20, 9.0
@@ -158,6 +171,11 @@ Graph 3.3: Pendulum length
         [x] One swing is too quick to time accurately with a stopwatch | Correct. Timing 10 swings makes the reaction time error much smaller compared with the time measured.
         [ ] 10 is the number of swings before it stops | Incorrect. A pendulum swings many more times than 10.
         [ ] It makes the pendulum swing faster | Incorrect. Counting swings does not change the pendulum.
+
+    .. cloze::
+        :instructions: Complete the trend statement using the first and last rows of the results table.
+
+        As the length of the pendulum increases from 10 cm to 100 cm, the time for 10 swings @@increases|decreases@@ from @@6.3@@ s to @@20.1@@ s.
 
     .. cloze::
 
@@ -185,6 +203,7 @@ Graph 3.4: Yeast fermentation
         :iv-unit: min
         :dv: Volume of carbon dioxide
         :dv-unit: mL
+        :height: 10
 
         0, 0
         10, 3
@@ -202,6 +221,11 @@ Graph 3.4: Yeast fermentation
         [x] The yeast has used up the sugar | Correct. Without sugar, the yeast cannot make any more carbon dioxide.
         [ ] The gas has all escaped | Incorrect. The gas is being collected, so it adds up.
         [ ] The yeast has started to make oxygen | Incorrect. Yeast makes carbon dioxide during fermentation.
+
+    .. cloze::
+        :instructions: Complete the trend statement using the first and last rows of the results table.
+
+        As the time increases from 0 min to 70 min, the volume of carbon dioxide @@increases|decreases@@ from @@0@@ mL to @@48@@ mL.
 
     .. cloze::
 

@@ -30,6 +30,7 @@ Graph 1.1: Stretching a spring
         :dv-unit: cm
         :show-coordinates:
         :tolerance: 1
+        :height: 8
 
         0, 0
         100, 2
@@ -44,6 +45,11 @@ Graph 1.1: Stretching a spring
         [x] Linear and directly proportional | Correct. The points make a straight line through the origin.
         [ ] Non-linear | Incorrect. The points make a straight line, not a curve.
         [ ] No relationship | Incorrect. The extension changes in a regular way as the mass changes.
+
+    .. cloze::
+        :instructions: Complete the trend statement using the first and last rows of the results table.
+
+        As the mass added increases from 0 g to 400 g, the extension of the spring @@increases|decreases@@ from @@0@@ cm to @@8@@ cm.
 
     .. cloze::
 
@@ -90,6 +96,11 @@ Graph 1.2: Filling a measuring cylinder
         [ ] The measuring cylinder | Incorrect. That is the equipment, not a variable.
 
     .. cloze::
+        :instructions: Complete the trend statement using the first and last rows of the results table.
+
+        As the time increases from 0 s to 40 s, the volume of water @@increases|decreases@@ from @@0@@ mL to @@60@@ mL.
+
+    .. cloze::
 
         #. As the time increases, the volume of water @@increases|decreases@@ at a @@steady|changing@@ rate.
         #. Every 10 seconds another @@15|10@@ mL of water drips into the cylinder.
@@ -117,6 +128,7 @@ Graph 1.3: Magnesium and acid
         :dv-unit: mL
         :show-coordinates:
         :tolerance: 1
+        :height: 8
 
         0, 0
         2, 8
@@ -132,6 +144,11 @@ Graph 1.3: Magnesium and acid
         [x] It doubles | Correct. 16 mL doubles to 32 mL. This happens when variables are directly proportional.
         [ ] It halves | Incorrect. The volume gets bigger, not smaller.
         [ ] It stays the same | Incorrect. Look at the table: 16 mL becomes 32 mL.
+
+    .. cloze::
+        :instructions: Complete the trend statement using the first and last rows of the results table.
+
+        As the length of magnesium ribbon increases from 0 cm to 10 cm, the volume of hydrogen gas @@increases|decreases@@ from @@0@@ mL to @@40@@ mL.
 
     .. cloze::
 
@@ -162,6 +179,7 @@ Graph 1.4: Walking at a steady speed
         :dv-unit: m
         :show-coordinates:
         :tolerance: 1
+        :height: 8
 
         0, 0
         4, 6
@@ -177,6 +195,11 @@ Graph 1.4: Walking at a steady speed
         [x] Steeper | Correct. A faster walker covers more distance in the same time, so the line rises more steeply.
         [ ] Less steep | Incorrect. A less steep line means a slower walker.
         [ ] Curved | Incorrect. A steady speed always gives a straight line.
+
+    .. cloze::
+        :instructions: Complete the trend statement using the first and last rows of the results table.
+
+        As the time increases from 0 s to 20 s, the distance walked @@increases|decreases@@ from @@0@@ m to @@30@@ m.
 
     .. cloze::
 

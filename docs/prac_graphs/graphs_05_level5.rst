@@ -30,6 +30,7 @@ Graph 5.1: Build your own table — toy car on a ramp
 
     .. graphing::
         :rows: 5
+        :height: 10
 
     .. multichoice::
 
@@ -46,6 +47,11 @@ Graph 5.1: Build your own table — toy car on a ramp
         [x] A curve that gets less steep | Correct. Each extra 10 cm adds less speed: 0.4, 0.3, 0.2 then 0.2 m/s.
         [ ] A straight line | Incorrect. The speed does not go up by the same amount each time.
         [ ] A curve that gets steeper | Incorrect. The increases in speed get smaller, not bigger.
+
+    .. cloze::
+        :instructions: Complete the trend statement using the first and last rows of the results table.
+
+        As the height of the ramp increases from 10 cm to 50 cm, the speed of the car @@increases|decreases@@ from @@0.9@@ m/s to @@2.0@@ m/s.
 
     .. cloze::
 
@@ -75,6 +81,7 @@ Graph 5.2: Light and distance
         :iv-unit: cm
         :dv: Light intensity
         :dv-unit: lux
+        :height: 8
 
         10, 1600
         20, 400
@@ -98,6 +105,11 @@ Graph 5.2: Light and distance
         [x] Between 10 cm and 20 cm | Correct. It drops by 1200 lux and the curve is steepest here.
         [ ] Between 50 cm and 60 cm | Incorrect. It only drops by 20 lux here.
         [ ] It changes at the same rate everywhere | Incorrect. That would give a straight line.
+
+    .. cloze::
+        :instructions: Complete the trend statement using the first and last rows of the results table.
+
+        As the distance from the lamp increases from 10 cm to 60 cm, the light intensity @@decreases|increases@@ from @@1600@@ lux to @@44@@ lux.
 
     .. cloze::
 
@@ -126,6 +138,7 @@ Graph 5.3: Heating ice
         :iv-unit: min
         :dv: Temperature
         :dv-unit: °C
+        :height: 8
 
         0, -20
         1, -12
@@ -153,6 +166,11 @@ Graph 5.3: Heating ice
         [x] The energy is used to break the bonds holding the particles in place | Correct. The particles gain enough energy to move past each other, so the solid becomes a liquid.
         [ ] The ice stops taking in energy | Incorrect. Energy is still being transferred to the ice.
         [ ] The thermometer is broken | Incorrect. The temperature rises again after the ice has melted.
+
+    .. cloze::
+        :instructions: Complete the trend statement using the first and last rows of the results table.
+
+        As the time increases from 0 min to 9 min, the temperature @@increases|decreases@@ from @@-20@@ °C to @@18@@ °C.
 
     .. cloze::
 
@@ -183,6 +201,7 @@ Graph 5.4: You choose the line — plant growth
         :iv-unit: days
         :dv: Height of seedling
         :dv-unit: cm
+        :height: 8
 
         0, 2
         5, 3
@@ -208,6 +227,11 @@ Graph 5.4: You choose the line — plant growth
         [x] Between day 15 and day 20 | Correct. It grew 7 cm in 5 days, and the curve is steepest here.
         [ ] Between day 0 and day 5 | Incorrect. It only grew 1 cm here.
         [ ] Between day 30 and day 35 | Incorrect. It only grew 1 cm here.
+
+    .. cloze::
+        :instructions: Complete the trend statement using the first and last rows of the results table.
+
+        As the time increases from 0 days to 35 days, the height of the seedling @@increases|decreases@@ from @@2@@ cm to @@27@@ cm.
 
     .. cloze::
 

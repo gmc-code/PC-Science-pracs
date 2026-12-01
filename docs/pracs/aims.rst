@@ -41,260 +41,82 @@ Aim:
 
 The following questions use identical wording for variables in the investigation description and in the  naming of the variables and in the aim.
 
-.. admonition:: Fill in the Gaps — Aims
-    :class: cloze
+Fill in the Gaps — Aims
+-----------------------
 
-    Answer each question.
+The following questions use identical wording for variables in the investigation description, in the naming of the variables and in the aim.
 
-    .. tab-set::
-        :sync-group: set1
+Drag the words and phrases from the word bank into the gaps.
 
-        .. tab-item:: Q1
-            :sync: q1
+.. clozegroup::
+    :show-instant-feedback:
 
-            Complete the following by filling in the missing words.
+    .. cloze::
+        :instructions: A student is investigating how the temperature of water affects the time taken for sugar to dissolve.
 
-            **Word list (A → Z):**
-            dissolve • temperature • time
+        #. The independent variable (IV) is the @@temperature of water@@.
+        #. The dependent variable (DV) is the @@time taken for sugar to dissolve@@.
+        #. Aim: To investigate the effect of the @@temperature of water@@ on the @@time taken for sugar to dissolve@@.
 
-            A student is investigating how the temperature of water affects the time taken for sugar to dissolve.
+    .. cloze::
+        :instructions: A student is investigating how the height of a ramp affects the distance travelled by a toy car.
 
-            1. The independent variable (IV) is the _____________________ of water.
-            2. The dependent variable (DV) is the _____________________ taken for  sugar to _____________________.
-            3. The aim of the experiment is:
+        #. The independent variable (IV) is the @@height of a ramp@@.
+        #. The dependent variable (DV) is the @@distance travelled by a toy car@@.
+        #. Aim: To investigate the effect of the @@height of a ramp@@ on the @@distance travelled by a toy car@@.
 
-            To investigate the effect of the __________________________________ on the __________________________________.
+    .. cloze::
+        :instructions: A student is investigating how the length of a rubber band affects the pitch of the sound produced.
 
+        #. The independent variable (IV) is the @@length of a rubber band@@.
+        #. The dependent variable (DV) is the @@pitch of the sound produced@@.
+        #. Aim: To investigate the effect of the @@length of a rubber band@@ on the @@pitch of the sound produced@@.
 
+    .. cloze::
+        :instructions: A student is investigating how the duration of sunlight affects the height of a plant.
 
-        .. tab-item:: Q2
-            :sync: q2
+        #. The independent variable (IV) is the @@duration of sunlight@@.
+        #. The dependent variable (DV) is the @@height of a plant@@.
+        #. Aim: To investigate the effect of the @@duration of sunlight@@ on the @@height of a plant@@.
 
-            Complete the following by filling in the missing words.
+    .. cloze::
+        :instructions: A student is investigating how the temperature of water affects the mass of salt dissolved.
 
-            **Word list (A → Z):**
-            ramp • height • distance
+        #. The independent variable (IV) is the @@temperature of water@@.
+        #. The dependent variable (DV) is the @@mass of salt dissolved@@.
+        #. Aim: To investigate the effect of the @@temperature of water@@ on the @@mass of salt dissolved@@.
 
-            A student is investigating how the height of a ramp affects the distance travelled by a toy car.
+    .. cloze::
+        :instructions: A student is investigating how the type of surface affects the friction force acting on a moving object.
 
-            1. The independent variable (IV) is the _____________________ of a _____________________.
-            2. The dependent variable (DV) is the _____________________ travelled by a toy car.
-            3. The aim of the experiment is:
+        #. The independent variable (IV) is the @@type of surface@@.
+        #. The dependent variable (DV) is the @@friction force acting on a moving object@@.
+        #. Aim: To investigate the effect of the @@type of surface@@ on the @@friction force acting on a moving object@@.
 
-            To investigate the effect of the __________________________________ on the __________________________________.
+    .. cloze::
+        :instructions: A student is investigating how the steepness of a slope affects the rate of erosion caused by water.
 
+        #. The independent variable (IV) is the @@steepness of a slope@@.
+        #. The dependent variable (DV) is the @@rate of erosion caused by water@@.
+        #. Aim: To investigate the effect of the @@steepness of a slope@@ on the @@rate of erosion caused by water@@.
 
-        .. tab-item:: Q3
-            :sync: q3
+    .. cloze::
+        :instructions: A student is investigating how the thickness of a wire affects the electric current flowing through it.
 
-            Complete the following by filling in the missing words.
+        #. The independent variable (IV) is the @@thickness of a wire@@.
+        #. The dependent variable (DV) is the electric @@current flowing through the wire@@.
+        #. Aim: To investigate the effect of the @@thickness of a wire@@ on the @@electric current flowing through the wire@@.
 
-            **Word list (A → Z):**
-            rubber band • length • pitch
+    .. cloze::
+        :instructions: A student is investigating how the concentration of carbon dioxide affects the rate of photosynthesis in a plant.
 
-            A student is investigating how the length of a rubber band affects the pitch of the sound produced.
+        #. The independent variable (IV) is the concentration of @@carbon dioxide@@.
+        #. The dependent variable (DV) is the @@rate of photosynthesis in a plant@@.
+        #. Aim: To investigate the effect of the @@concentration of carbon dioxide@@ on the @@rate of photosynthesis in a plant@@.
 
-            1. The independent variable (IV) is the _____________________ of a _____________________.
-            2. The dependent variable (DV) is the _____________________ of the sound produced.
-            3. The aim of the experiment is:
+    .. cloze::
+        :instructions: A student is investigating how the surface area of water affects the rate of evaporation.
 
-            To investigate the effect of the __________________________________ on the __________________________________.
-
-
-        .. tab-item:: Q4
-            :sync: q4
-
-            Complete the following by filling in the missing words.
-
-            **Word list (A → Z):**
-            duration • sunlight • height
-
-            A student is investigating how the duration of sunlight affects the height of a plant.
-
-            1. The independent variable (IV) is the _____________________ of _____________________.
-            2. The dependent variable (DV) is the _____________________ of a plant.
-            3. The aim of the experiment is:
-
-            To investigate the effect of the __________________________________ on the __________________________________.
-
-
-        .. tab-item:: Q5
-            :sync: q5
-
-            Complete the following by filling in the missing words.
-
-            **Word list (A → Z):**
-            dissolved •  mass • temperature
-
-            A student is investigating how the temperature of water affects the mass of salt dissolved.
-
-            1. The independent variable (IV) is the _____________________ of water.
-            2. The dependent variable (DV) is the _____________________ of salt _____________________.
-            3. The aim of the experiment is:
-
-            To investigate the effect of the __________________________________ on the __________________________________.
-
-
-        .. tab-item:: Q6
-            :sync: q6
-
-            Complete the following by filling in the missing words.
-
-            **Word list (A → Z):**
-            force • friction • surface
-
-            A student is investigating how the type of surface affects the friction force acting on a moving object.
-
-            1. The independent variable (IV) is the type of _____________________.
-            2. The dependent variable (DV) is the _____________  _____________ acting on a moving object.
-            3. The aim of the experiment is:
-
-            To investigate the effect of the __________________________________ on the __________________________________.
-
-
-        .. tab-item:: Q7
-            :sync: q7
-
-            Complete the following by filling in the missing words.
-
-            **Word list (A → Z):**
-            erosion • steepness • water
-
-            A student is investigating how the steepness of a slope affects the rate of erosion caused by water.
-
-            1. The independent variable (IV) is the _____________________ of a slope.
-            2. The dependent variable (DV) is the rate of _____________________ caused by _____________________.
-            3. The aim of the experiment is:
-
-            To investigate the effect of the __________________________________ on the __________________________________.
-
-
-        .. tab-item:: Q8
-            :sync: q8
-
-            Complete the following by filling in the missing words.
-
-            **Word list (A → Z):**
-            current • thickness • wire
-
-            A student is investigating how the thickness of a wire affects the electric current flowing through it.
-
-            1. The independent variable (IV) is the _____________________ of a _____________________.
-            2. The dependent variable (DV) is the electric _____________________ flowing through the wire.
-            3. The aim of the experiment is:
-
-            To investigate the effect of the __________________________________ on the __________________________________.
-
-
-        .. tab-item:: Q9
-            :sync: q9
-
-            Complete the following by filling in the missing words.
-
-            **Word list (A → Z):**
-            carbon dioxide • photosynthesis • rate
-
-            A student is investigating how the concentration of carbon dioxide affects the rate of photosynthesis in a plant.
-
-            1. The independent variable (IV) is the concentration of _____________________.
-            2. The dependent variable (DV) is the _____________________ of _____________________ in a plant.
-            3. The aim of the experiment is:
-
-            To investigate the effect of the __________________________________ on the __________________________________.
-
-
-        .. tab-item:: Q10
-            :sync: q10
-
-            Complete the following by filling in the missing words.
-
-            **Word list (A → Z):**
-            evaporation • surface area • water
-
-            A student is investigating how the surface area of water affects the rate of evaporation.
-
-            1. The independent variable (IV) is the _____________________ of _____________________.
-            2. The dependent variable (DV) is the rate of _____________________.
-            3. The aim of the experiment is:
-
-            To investigate the effect of the __________________________________ on the __________________________________.
-
-
-    .. dropdown:: Reveal Answer Key
-        :icon: check-circle
-        :class-container: dropdown-cloze
-
-        .. tab-set::
-            :sync-group: set1
-
-            .. tab-item:: Q1
-                :sync: q1
-
-                1. temperature
-                2. time, dissolve
-                3. temperature of water, time taken for sugar to dissolve
-
-            .. tab-item:: Q2
-                :sync: q2
-
-                1. height, ramp
-                2. distance
-                3. height of a ramp, distance travelled by a toy car
-
-            .. tab-item:: Q3
-                :sync: q3
-
-                1. length, rubber band
-                2. pitch
-                3. length of a rubber band, pitch of the sound produced
-
-            .. tab-item:: Q4
-                :sync: q4
-
-                1. duration, sunlight
-                2. height
-                3. duration of sunlight, height of a plant
-
-            .. tab-item:: Q5
-                :sync: q5
-
-                1. temperature
-                2. mass, dissolved
-                3. temperature of water, mass of salt dissolved
-
-            .. tab-item:: Q6
-                :sync: q6
-
-                1. surface
-                2. friction, force
-                3. type of surface, friction force
-
-            .. tab-item:: Q7
-                :sync: q7
-
-                1. steepness
-                2. erosion, water
-                3. steepness of a slope, rate of erosion caused by water
-
-            .. tab-item:: Q8
-                :sync: q8
-
-                1. thickness, wire
-                2. current
-                3. thickness of a wire, electric current flowing through the wire.
-
-            .. tab-item:: Q9
-                :sync: q9
-
-                1. carbon dioxide
-                2. rate, photosynthesis
-                3. concentration of carbon dioxide, rate of photosynthesis in a plant
-
-            .. tab-item:: Q10
-                :sync: q10
-
-                1. surface area, water
-                2. evaporation
-                3. surface area of water, rate of evaporation
-
-
+        #. The independent variable (IV) is the @@surface area of water@@.
+        #. The dependent variable (DV) is the @@rate of evaporation@@.
+        #. Aim: To investigate the effect of the @@surface area of water@@ on the @@rate of evaporation@@.

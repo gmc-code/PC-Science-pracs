@@ -33,6 +33,7 @@ Graph 4.1: Rotocopter wing length
         :dv-unit: s
         :line: bestfit
         :zero: x
+        :height: 8
 
         4, 1.12, 1.08, 1.10
         6, 1.31, 1.35, 1.30
@@ -55,6 +56,11 @@ Graph 4.1: Rotocopter wing length
         [x] The height the rotocopter is dropped from | Correct. The drop height stays at 2 m so only the wing length changes.
         [ ] The wing length | Incorrect. The wing length is the IV, so it is changed.
         [ ] The fall time | Incorrect. The fall time is the DV, so it is measured.
+
+    .. cloze::
+        :instructions: Complete the trend statement using the first and last rows of the results table.
+
+        As the wing length increases from 4 cm to 12 cm, the average fall time @@increases|decreases@@ from @@1.10@@ s to @@1.90@@ s.
 
     .. cloze::
 
@@ -84,6 +90,7 @@ Graph 4.2: Bouncing ball (with an outlier)
         :dv-unit: cm
         :line: bestfit
         :average-dp: 1
+        :height: 8
 
         20, 14, 15, 14
         40, 29, 30, 28
@@ -106,6 +113,11 @@ Graph 4.2: Bouncing ball (with an outlier)
         [x] The point for 80 cm sits well below the line of best fit | Correct. The outlier pulls the average down to 51.3 cm.
         [ ] It makes the line curve | Incorrect. The line of best fit is still straight.
         [ ] It has no effect | Incorrect. The outlier is included in the average, so that point is too low.
+
+    .. cloze::
+        :instructions: Complete the trend statement using the first and last rows of the results table.
+
+        As the drop height increases from 20 cm to 100 cm, the average bounce height @@increases|decreases@@ from @@14.3@@ cm to @@74.0@@ cm.
 
     .. cloze::
 
@@ -133,6 +145,7 @@ Graph 4.3: Temperature and dissolving time
         :iv-unit: °C
         :dv: Time to dissolve
         :dv-unit: s
+        :height: 10
 
         20, 95, 98, 92
         40, 52, 49, 55
@@ -154,6 +167,11 @@ Graph 4.3: Temperature and dissolving time
         [x] The water particles move faster and hit the sugar more often | Correct. Faster particles break the sugar away more quickly.
         [ ] Hot water is a different substance | Incorrect. It is still water.
         [ ] The sugar melts | Incorrect. Sugar dissolves in the water. It does not melt at these temperatures.
+
+    .. cloze::
+        :instructions: Complete the trend statement using the first and last rows of the results table.
+
+        As the water temperature increases from 20 °C to 80 °C, the average time to dissolve @@decreases|increases@@ from @@95@@ s to @@20@@ s.
 
     .. cloze::
 
@@ -181,6 +199,7 @@ Graph 4.4: Electromagnet coils
         :dv: Paper clips lifted
         :line: bestfit
         :average-dp: 1
+        :height: 9
 
         10, 3, 4, 3
         20, 7, 7, 8
@@ -203,6 +222,11 @@ Graph 4.4: Electromagnet coils
         [x] The battery used | Correct. The same battery keeps the current the same, so only the number of coils changes.
         [ ] The number of coils | Incorrect. That is the IV.
         [ ] The number of paper clips lifted | Incorrect. That is the DV.
+
+    .. cloze::
+        :instructions: Complete the trend statement using the first and last rows of the results table.
+
+        As the number of coils increases from 10 to 50, the average number of paper clips lifted @@increases|decreases@@ from @@3.3@@ to @@18.0@@.
 
     .. cloze::
 
