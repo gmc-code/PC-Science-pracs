@@ -1,4 +1,4 @@
-.. PC-Science-and-language documentation master file.
+.. PC-Science-pracs documentation master file.
 .. Use https://emojipedia.org/repeat-button/ for icons/emojis
 .. https://emojidb.org/maths-emojis
 .. 📚🖹
@@ -6,7 +6,7 @@
 
 
 ====================================================
-PC-Science-and-language
+PC-Science-pracs
 ====================================================
 
 .. toctree::
