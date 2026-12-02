@@ -2,7 +2,7 @@
 Level 3: Curves (Non-linear Relationships)
 ====================================================
 
-.. admonition:: What you will practise
+.. admonition:: What will be practised
     :class: note
 
     * Plotting points that make a **curve**.

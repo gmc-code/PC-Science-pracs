@@ -97,7 +97,7 @@ Parallax Error Quiz
         2. If an observer consistently reads a scale from the same wrong position, the error is classified as @@systematic@@.
         3. A parallax error belongs to the @@observational@@ source category.
         4. Parallax error reduces the @@accuracy@@ of recorded data, whereas precision remains unaffected.
-        5. To eliminate parallax error, ensure your line of sight is @@level@@ with the scale being read.
+        5. To eliminate parallax error, ensure the line of sight is @@level@@ with the scale being read.
 
 ----
 
@@ -160,7 +160,7 @@ Parallax Error Quiz
 
                 [ ] Take multiple readings quickly and calculate the mean.
                 [ ] Use a higher-resolution ruler or scale.
-                [x] Position your line of sight directly level with the meniscus or scale marking.
+                [x] Position the line of sight directly level with the meniscus or scale marking.
                 [ ] Subtract a random value from every trial to adjust the measurement.
 
 ----
@@ -202,7 +202,7 @@ Parallax Error Quiz
                     :marks: 3
 
                     Explain how this error would affect the student's volume
-                    measurements. In your answer, refer to the direction of the error and
+                    measurements. In the answer, refer to the direction of the error and
                     its effect on the accuracy and precision of the results.
 
                     .. model-answer::

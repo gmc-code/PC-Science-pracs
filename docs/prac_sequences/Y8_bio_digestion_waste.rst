@@ -34,7 +34,7 @@ tap a box.
 
    .. step:: images/Y8_bio_digestion_waste/digestion_step4.png
 
-      Mash the biscuits up in your hands, taking care not to open the bag
+      Mash the biscuits up by hand, taking care not to open the bag
 
    .. step:: images/Y8_bio_digestion_waste/digestion_step5.png
 

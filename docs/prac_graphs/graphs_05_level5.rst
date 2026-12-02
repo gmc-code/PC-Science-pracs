@@ -2,21 +2,21 @@
 Level 5: Challenge Graphs
 ====================================================
 
-.. admonition:: What you will practise
+.. admonition:: What will be practised
     :class: note
 
-    * Building your own results table from a description of an experiment.
+    * Building a results table from a description of an experiment.
     * Graphs with steep curves, flat sections and negative values.
     * Deciding whether a straight line or a curve is the right choice.
 
-| In Graph 5.1 you type in the table yourself. In Graph 5.4 you choose the type of line in **⚙ Graph settings**.
+| In Graph 5.1 the whole table is typed in. In Graph 5.4 the type of line is chosen in **⚙ Graph settings**.
 
 ----
 
-Graph 5.1: Build your own table — toy car on a ramp
+Graph 5.1: Build the table — toy car on a ramp
 ----------------------------------------------------
 
-| *Year 8 Energy.* Read the method and results, then fill in the results table yourself. Type in the IV, the DV, their units and the values, then press **Draw graph paper**.
+| *Year 8 Energy.* Read the method and results, then fill in the results table. Type in the IV, the DV, their units and the values, then press **Draw graph paper**.
 
 .. admonition:: Mia's experiment
     :class: note
@@ -42,7 +42,7 @@ Graph 5.1: Build your own table — toy car on a ramp
 
     .. multichoice::
 
-        Which shape did your graph make?
+        Which shape did the graph make?
 
         [x] A curve that gets less steep | Correct. Each extra 10 cm adds less speed: 0.4, 0.3, 0.2 then 0.2 m/s.
         [ ] A straight line | Incorrect. The speed does not go up by the same amount each time.
@@ -186,11 +186,11 @@ Graph 5.3: Heating ice
 
 ----
 
-Graph 5.4: You choose the line — plant growth
+Graph 5.4: Choosing the line — plant growth
 ----------------------------------------------------
 
 | *Year 7 Living things.* The height of a bean seedling was measured every 5 days.
-| Plot the points, then open **⚙ Graph settings** and choose the line type that best suits the data before you press **Draw my line**.
+| Plot the points, then open **⚙ Graph settings** and choose the line type that best suits the data before pressing **Draw my line**.
 
 .. activitygroup::
     :title: Plant growth

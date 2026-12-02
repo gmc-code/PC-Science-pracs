@@ -213,7 +213,7 @@ Method Limitation Quiz
                     :marks: 3
 
                     Explain how this error would affect the group's height
-                    measurements. In your answer, refer to its effect on the accuracy and
+                    measurements. In the answer, refer to its effect on the accuracy and
                     precision of the results.
 
                     .. model-answer::

@@ -9,7 +9,7 @@ Examples
 
 - Keep survey respondents' answers private.
 - Do not misuse personal or medical data beyond what participants consented to.
-- Follow all safety procedures to avoid harm to yourself and others during investigations.
+- Follow all safety procedures to avoid harm to anyone during investigations.
 - Source specimens ethically — avoid populations that are endangered or protected.
 - Use simulations or models instead of live animals when valid alternatives exist.
 - Protect animal participants — in any procedure, welfare comes before results.

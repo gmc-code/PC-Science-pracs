@@ -286,7 +286,7 @@ This term measures how far something travels or the length of a path.
 .. rubric:: Time:
 
 Refers to the duration or length of an event or process.
-This measurement tells us how long it takes for something to happen.
+This measurement shows how long it takes for something to happen.
 
 .. rubric:: Size:
 

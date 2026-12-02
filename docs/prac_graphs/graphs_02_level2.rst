@@ -2,12 +2,13 @@
 Level 2: Straight Lines with Harder Scales
 ====================================================
 
-.. admonition:: What you will practise
+.. admonition:: What will be practised
     :class: note
 
     * Reading scales where each small division is worth a decimal, such as 0.4 or 0.01.
     * Plotting decimal values without the coordinates shown.
     * Straight lines that do **not** pass through the origin.
+    * A straight line that slopes **down** (a negative gradient).
     * Drawing a **line of best fit** when the points are not exactly in a line.
 
 .. admonition:: Line of best fit
@@ -231,3 +232,61 @@ Graph 2.4: Heating water
         After 4 minutes the temperature was @@51@@ °C.
         In 6 minutes the temperature rose by @@43@@ °C.
         That is about @@7@@ °C each minute.
+
+----
+
+Graph 2.5: Lowering a block into water
+----------------------------------------------------
+
+| *Year 7 Forces.* A metal block was hung from a spring balance (newton meter) and lowered into a beaker of water, 1 cm at a time. The reading on the spring balance was recorded.
+
+.. activitygroup::
+    :title: Lowering a block into water
+    :reveal: answer
+
+    .. graphing::
+        :iv: Depth of block under water
+        :iv-unit: cm
+        :dv: Spring balance reading
+        :dv-unit: N
+        :zero: x
+        :height: 9
+
+        0, 4.0
+        1, 3.7
+        2, 3.4
+        3, 3.1
+        4, 2.8
+        5, 2.5
+
+    .. multichoice::
+
+        What type of gradient does the line have?
+
+        [x] Negative | Correct. The line slopes down because the reading decreases as the block goes deeper.
+        [ ] Positive | Incorrect. A positive gradient slopes up.
+        [ ] Zero | Incorrect. A zero gradient is a flat line.
+
+    .. multichoice::
+
+        Why does the spring balance reading decrease?
+
+        [x] The water pushes up on the block, and the push gets bigger as more of the block goes under | Correct. This upward push is called upthrust (or buoyancy).
+        [ ] The block gets lighter because it dissolves | Incorrect. A metal block does not dissolve in water.
+        [ ] The spring balance gets wet | Incorrect. Water on the spring balance would not change the reading in a steady way.
+
+    .. cloze::
+        :instructions: Complete the trend statement using the first and last rows of the results table.
+
+        As the depth of the block under water increases from 0 cm to 5 cm, the spring balance reading @@decreases|increases@@ from @@4.0@@ N to @@2.5@@ N.
+
+    .. cloze::
+
+        #. The points make a @@straight|curved@@ line, so the relationship is @@linear|non-linear@@.
+        #. Every 1 cm deeper, the reading goes down by @@0.3|1.0@@ N.
+        #. The line does @@not pass|pass@@ through the origin.
+
+    .. fillin::
+
+        Before the block touched the water, the reading was @@4.0@@ N.
+        When the block was 3 cm under water, the upward push of the water was @@0.9@@ N.

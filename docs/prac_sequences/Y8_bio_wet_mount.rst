@@ -38,7 +38,7 @@ tap a box.
 
    .. step:: images/Y8_bio_wet_mount/wetmount_step5.png
 
-      Draw detailed sketches of what you see, with a title, the magnification and comments
+      Draw detailed sketches of what is seen, with a title, the magnification and comments
 
    .. step:: images/Y8_bio_wet_mount/wetmount_step6.png
 

@@ -11,14 +11,14 @@ Question 2: Variables
     :class: important
 
     | a. Complete the table by providing one variable from the investigation for each classification.
-    | b. Using your identified controlled variable for part a, justify why it needs to be controlled.
+    | b. Using the controlled variable identified in part a, justify why it needs to be controlled.
 
 .. admonition:: Key ideas
     :class: note
 
-    * **Independent variable (IV)**: the one variable you deliberately **change**.
-    * **Dependent variable (DV)**: the variable you **measure or calculate** to see the effect.
-    * **Controlled variables**: everything you keep the **same** so that the test is fair.
+    * **Independent variable (IV)**: the one variable that is deliberately **changed**.
+    * **Dependent variable (DV)**: the variable that is **measured or calculated** to see the effect.
+    * **Controlled variables**: everything that is kept the **same** so that the test is fair.
     * A controlled variable must be kept the same so that **only the IV** can cause a change in the DV.
 
 .. list-table::
@@ -91,7 +91,7 @@ Question 4: Hypothesis
     :class: important
 
     Using the information given throughout this document, construct a hypothesis for this experiment.
-    Give a reason for your response.
+    Give a reason for the response.
 
 .. admonition:: Key ideas
     :class: note

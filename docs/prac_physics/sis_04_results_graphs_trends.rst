@@ -54,8 +54,8 @@
 .. admonition:: Watch out
     :class: warning
 
-    Add all three trials **before** dividing by 3. Use brackets on your calculator.
-    Check that your average sits **between** the smallest and largest trial value. If it doesn't, you have made a mistake.
+    Add all three trials **before** dividing by 3. Use brackets on the calculator.
+    Check that the average sits **between** the smallest and largest trial value. If it doesn't, a mistake has been made.
 
 Fill in the gaps
 ~~~~~~~~~~~~~~~~~~~~~~
@@ -69,7 +69,7 @@ Fill in the gaps
     4. Averages are usually rounded to one @@decimal@@ place.
     5. An average must sit between the smallest and @@largest@@ trial value.
 
-Check your understanding
+Check for understanding
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. mcqgroup::
@@ -109,7 +109,7 @@ Check your understanding
         What is the average of 28 cm, 31 cm and 30 cm?
 
         [x] 29.7 cm | Correct. 89 ÷ 3 = 29.7 cm.
-        [ ] 89.0 cm | Incorrect. That is the total; you still need to divide by 3.
+        [ ] 89.0 cm | Incorrect. That is the total; it still needs to be divided by 3.
         [ ] 30.0 cm | Incorrect. Check the division: 89 ÷ 3.
         [ ] 3.0 cm | Incorrect. That is the range.
 
@@ -206,7 +206,7 @@ Fill in the gaps
     4. Scales must be @@even@@, with each square worth the same amount.
     5. A line of best @@fit@@ passes close to all the points without joining the dots.
 
-Check your understanding
+Check for understanding
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. mcqgroup::
@@ -275,7 +275,7 @@ Check your understanding
         [x] The averages for each height | Correct.
         [ ] Every individual trial | Incorrect. Plot the averages.
         [ ] Only the largest trial at each height | Incorrect. This ignores the other trials.
-        [ ] The true values only | Incorrect. You graph your own results.
+        [ ] The true values only | Incorrect. The measured results are graphed.
 
     .. multichoice::
 
@@ -289,7 +289,7 @@ Check your understanding
     .. multichoice::
         :torf:
 
-        You should join the dots on a line graph with a ruler.
+        The dots on a line graph should be joined with a ruler.
 
         [ ] True | Incorrect. Draw a single line of best fit instead.
         [x] False | Correct. Do not join the dots; draw one line of best fit.
@@ -332,10 +332,10 @@ Fill in the gaps
 
     1. A @@trend@@ describes how the DV changes as the IV changes.
     2. As the ramp height increased, the distance rolled @@increased@@.
-    3. You must use @@data@@ from the table or graph to support your answer.
+    3. The answer must be supported with @@data@@ from the table or graph.
     4. The points form a straight line, so the relationship is @@linear@@.
 
-Check your understanding
+Check for understanding
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. mcqgroup::
@@ -417,7 +417,7 @@ Check your understanding
 
     .. multichoice::
 
-        Using the straight-line pattern, what distance would you predict for a ramp height of 12.5 cm?
+        Using the straight-line pattern, what distance would be predicted for a ramp height of 12.5 cm?
 
         [x] About 75 cm | Correct. It sits halfway between 60 cm (10 cm) and 90 cm (15 cm).
         [ ] About 12.5 cm | Incorrect. That is the height, not the distance.

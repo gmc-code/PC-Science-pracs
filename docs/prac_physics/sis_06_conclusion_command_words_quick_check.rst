@@ -12,7 +12,7 @@
 
     #. **The purpose:** restate the aim.
     #. **The hypothesis:** say whether it was **supported** or **not supported**.
-    #. **The findings with data:** summarise the trend using numbers from your results.
+    #. **The findings with data:** summarise the trend using numbers from the results.
     #. **The explanation:** use science (GPE → KE) to explain why it happened.
 
 .. admonition:: Model conclusion
@@ -39,7 +39,7 @@ Fill in the gaps
     4. It uses science to @@explain@@ why the results happened.
     5. Never say a hypothesis was @@proven@@.
 
-Check your understanding
+Check for understanding
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. mcqgroup::
@@ -77,7 +77,7 @@ Check your understanding
     .. multichoice::
         :torf:
 
-        "The results proved my hypothesis was right" is a good sentence for a conclusion.
+        "The results proved the hypothesis was right" is a good sentence for a conclusion.
 
         [ ] True | Incorrect. Never say "proven" or "right".
         [x] False | Correct. Say the hypothesis was supported by the results.
@@ -87,7 +87,7 @@ Check your understanding
         What must the findings part of a conclusion include?
 
         [x] Numbers from the results | Correct. For example, 29.7 cm to 117.0 cm.
-        [ ] Only words like "a lot" or "more" | Incorrect. You must use data.
+        [ ] Only words like "a lot" or "more" | Incorrect. Data must be used.
         [ ] The method steps | Incorrect. Those belong in the method.
         [ ] The list of hazards | Incorrect. Those belong in the risk assessment.
 
@@ -152,13 +152,13 @@ Check your understanding
    * - Explain
      - Say **what** happens AND **why** (use "because").
    * - Predict
-     - Say what you think **will** happen, and give a reason.
+     - Say what **will** happen, and give a reason.
    * - Calculate
      - Show the working and give the answer **with units**.
    * - Compare
      - Give similarities **and** differences, using words like "whereas" or "higher than".
    * - Justify / with reference to the data
-     - Back up your answer with **numbers** from the table or graph.
+     - Back up the answer with **numbers** from the table or graph.
 
 Fill in the gaps
 ~~~~~~~~~~~~~~~~~~~~~~
@@ -172,7 +172,7 @@ Fill in the gaps
     4. @@Calculate@@ means show the working and give the answer with units.
     5. Compare means give similarities and @@differences@@.
 
-Check your understanding
+Check for understanding
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. mcqgroup::
@@ -182,16 +182,16 @@ Check your understanding
 
     .. multichoice::
 
-        What does the command word "Identify" ask you to do?
+        What does the command word "Identify" ask for?
 
         [x] Name it with a word or short phrase | Correct.
         [ ] Say what happens and why | Incorrect. That is "Explain".
-        [ ] Show your working with units | Incorrect. That is "Calculate".
+        [ ] Show the working with units | Incorrect. That is "Calculate".
         [ ] Give similarities and differences | Incorrect. That is "Compare".
 
     .. multichoice::
 
-        What does "Describe" ask you to do?
+        What does "Describe" ask for?
 
         [x] Say what happens, with details or data | Correct.
         [ ] Say what happens and why | Incorrect. "Explain" also needs the reason.
@@ -200,7 +200,7 @@ Check your understanding
 
     .. multichoice::
 
-        What does "Explain" ask you to do?
+        What does "Explain" ask for?
 
         [x] Say what happens AND why, using "because" | Correct.
         [ ] Only say what happens | Incorrect. That is "Describe".
@@ -209,16 +209,16 @@ Check your understanding
 
     .. multichoice::
 
-        What does "Predict" ask you to do?
+        What does "Predict" ask for?
 
-        [x] Say what you think will happen, and give a reason | Correct.
+        [x] Say what will happen, and give a reason | Correct.
         [ ] Say what has already happened | Incorrect. That is "Describe".
         [ ] Show the working | Incorrect. That is "Calculate".
         [ ] Name a variable | Incorrect. That is "Identify".
 
     .. multichoice::
 
-        What does "Calculate" ask you to do?
+        What does "Calculate" ask for?
 
         [x] Show the working and give the answer with units | Correct.
         [ ] Give an estimate without working | Incorrect. Working must be shown.
@@ -227,7 +227,7 @@ Check your understanding
 
     .. multichoice::
 
-        What does "Compare" ask you to do?
+        What does "Compare" ask for?
 
         [x] Give similarities and differences | Correct. Use words like "whereas" or "higher than".
         [ ] Describe only one thing | Incorrect. Compare needs at least two things.
@@ -236,12 +236,12 @@ Check your understanding
 
     .. multichoice::
 
-        What does "Justify" or "with reference to the data" ask you to do?
+        What does "Justify" or "with reference to the data" ask for?
 
-        [x] Back up your answer with numbers from the table or graph | Correct.
-        [ ] Give your opinion only | Incorrect. You need evidence from the data.
-        [ ] Draw a new graph | Incorrect. Use the data you have.
-        [ ] Repeat the question | Incorrect. You must give evidence.
+        [x] Back up the answer with numbers from the table or graph | Correct.
+        [ ] Give an opinion only | Incorrect. Evidence from the data is needed.
+        [ ] Draw a new graph | Incorrect. Use the data provided.
+        [ ] Repeat the question | Incorrect. Evidence must be given.
 
     .. multichoice::
 
@@ -274,7 +274,7 @@ Check your understanding
 ------------------------------------------------
 
 | Answer these questions without looking back. All 12 questions are shown.
-| Turn on **Instant Feedback** to check each answer as you go.
+| Turn on **Instant Feedback** to check each answer straight away.
 
 .. mcqgroup::
     :show-instant-feedback:
@@ -353,7 +353,7 @@ Check your understanding
 
     .. multichoice::
 
-        What error happens when you read a ruler from an angle?
+        What error happens when a ruler is read from an angle?
 
         [x] Parallax error | Correct.
         [ ] Random error | Incorrect. Random errors cause unpredictable scatter.

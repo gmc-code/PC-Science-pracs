@@ -2,7 +2,7 @@
 Graphing Review Quiz
 ====================================================
 
-| Test what you have learnt in Levels 1 to 5.
+| Test what has been learnt in Levels 1 to 5.
 
 Multiple choice
 ----------------------------------------------------
@@ -15,7 +15,7 @@ Multiple choice
 
         On a line graph, the independent variable goes on the:
 
-        [x] Horizontal axis | Correct. The IV is the variable you change.
+        [x] Horizontal axis | Correct. The IV is the variable that is changed.
         [ ] Vertical axis | Incorrect. The DV goes on the vertical axis.
 
     .. multichoice::
@@ -52,7 +52,7 @@ Multiple choice
 
     .. multichoice::
 
-        When should you draw a straight line of best fit?
+        When should a straight line of best fit be drawn?
 
         [x] When the points lie roughly along a straight line | Correct. The line has about the same number of points above and below it.
         [ ] Always | Incorrect. If the points make a curve, draw a smooth curve.
@@ -95,8 +95,8 @@ Cloze
 
 .. cloze::
 
-    #. The variable you change is the @@independent|dependent@@ variable.
-    #. The variable you measure is the @@dependent|independent@@ variable.
+    #. The variable that is changed is the @@independent|dependent@@ variable.
+    #. The variable that is measured is the @@dependent|independent@@ variable.
     #. A straight-line graph shows a @@linear|non-linear@@ relationship.
     #. A curved graph shows a @@non-linear|linear@@ relationship.
     #. Repeating trials and calculating an @@average|outlier@@ makes results more @@reliable|exciting@@.

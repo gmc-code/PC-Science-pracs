@@ -26,7 +26,7 @@ tap a box.
 
    .. step:: images/Y8_SIS_rotocopter/rotocopter_step2.png
 
-      In your results table, note the first length on the wings
+      In the results table, note the first length on the wings
 
    .. step:: images/Y8_SIS_rotocopter/rotocopter_step3.png
 
@@ -38,7 +38,7 @@ tap a box.
 
    .. step:: images/Y8_SIS_rotocopter/rotocopter_step5.png
 
-      Record the new length of the wings in your table
+      Record the new length of the wings in the table
 
    .. step:: images/Y8_SIS_rotocopter/rotocopter_step6.png
 

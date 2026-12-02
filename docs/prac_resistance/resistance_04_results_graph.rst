@@ -10,7 +10,7 @@ Question 8: Results table and resistance
 .. admonition:: Question 8
     :class: important
 
-    For the different conditions of your independent variable in the first column, enter your measured values
+    For the different conditions of the independent variable in the first column, enter the measured values
     for current and voltage in the table, then calculate the resistance (R = V ÷ I). Show working out.
 
 .. admonition:: Key ideas
@@ -78,8 +78,8 @@ Question 9: Graph
 
     On the grid:
 
-    * Plot the values of resistance on the y-axis and the corresponding value of your independent variable on the x-axis.
-    * Use a line graph if your independent variable is quantitative, or a column graph if it is qualitative.
+    * Plot the values of resistance on the y-axis and the corresponding value of the independent variable on the x-axis.
+    * Use a line graph if the independent variable is quantitative, or a column graph if it is qualitative.
     * Label both axes with titles and units if applicable.
     * Include an appropriate title.
 

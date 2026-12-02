@@ -22,11 +22,11 @@ tap a box.
 
    .. step:: images/Y8_bio_heart_rate/heartrate_step1.png
 
-      When you are sitting quietly, find your pulse on your wrist or at the side of your neck
+      While sitting quietly, find the pulse on the wrist or at the side of the neck
 
    .. step:: images/Y8_bio_heart_rate/heartrate_step2.png
 
-      Count your pulse for 15 seconds and multiply by 4; repeat twice more and calculate the average resting rate
+      Count the pulse for 15 seconds and multiply by 4; repeat twice more and calculate the average resting rate
 
    .. step:: images/Y8_bio_heart_rate/heartrate_step3.png
 
@@ -34,19 +34,19 @@ tap a box.
 
    .. step:: images/Y8_bio_heart_rate/heartrate_step4.png
 
-      When you stop, immediately count your pulse for 15 seconds and multiply by 4
+      Straight after stopping, count the pulse for 15 seconds and multiply by 4
 
    .. step:: images/Y8_bio_heart_rate/heartrate_step5.png
 
-      Sit down and wait 5 minutes, taking your pulse every minute until it does not get any lower
+      Sit down and wait 5 minutes, taking the pulse every minute until it does not get any lower
 
    .. step:: images/Y8_bio_heart_rate/heartrate_step6.png
 
-      Repeat the 1 minute star jumps, pulse and rest two more times so you have three trials
+      Repeat the 1 minute star jumps, pulse and rest two more times so there are three trials
 
    .. step:: images/Y8_bio_heart_rate/heartrate_step7.png
 
-      Complete star jumps for 3 minutes, take your pulse straight away and rest; do three trials
+      Complete star jumps for 3 minutes, take the pulse straight away and rest; do three trials
 
    .. step:: images/Y8_bio_heart_rate/heartrate_step8.png
 

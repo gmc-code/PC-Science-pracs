@@ -2,18 +2,19 @@
 Level 4: Trials, Averages and Outliers
 ====================================================
 
-.. admonition:: What you will practise
+.. admonition:: What will be practised
     :class: note
 
     * Reading results tables with three trials.
     * Plotting the **average** for each IV value.
     * Spotting an **outlier** and working out what to do about it.
+    * A graph where changing the IV does **not** change the DV (a zero gradient).
 
 .. admonition:: Averages and outliers
     :class: hint
 
-    | **Average** = add up the trials ÷ the number of trials. The Average column is worked out for you. Plot the average.
-    | An **outlier** is a result that is very different from the other trials. It is usually caused by a mistake. Repeat that trial, or leave the outlier out when you work out the average.
+    | **Average** = add up the trials ÷ the number of trials. The Average column has already been worked out. Plot the average.
+    | An **outlier** is a result that is very different from the other trials. It is usually caused by a mistake. Repeat that trial, or leave the outlier out when the average is worked out.
 
 ----
 
@@ -237,3 +238,61 @@ Graph 4.4: Electromagnet coils
 
         The average for 20 coils is @@7.3@@ paper clips.
         The independent variable is the number of @@coils@@.
+
+----
+
+Graph 4.5: Pendulum mass
+----------------------------------------------------
+
+| *Year 8 SIS.* Different masses were hung on a 50 cm pendulum. The time for 10 swings was measured three times for each mass.
+
+.. activitygroup::
+    :title: Pendulum mass
+    :reveal: answer
+
+    .. graphing::
+        :iv: Mass of pendulum bob
+        :iv-unit: g
+        :dv: Time for 10 swings
+        :dv-unit: s
+        :line: bestfit
+        :average-dp: 1
+        :height: 8
+
+        20, 14.1, 14.3, 14.2
+        40, 14.3, 14.2, 14.1
+        60, 14.2, 14.0, 14.4
+        80, 14.0, 14.3, 14.3
+        100, 14.3, 14.1, 14.2
+
+    .. multichoice::
+
+        What does the line of best fit look like?
+
+        [x] A flat (horizontal) line, so the gradient is zero | Correct. Every average is 14.2 s, so the line does not go up or down.
+        [ ] A line that slopes up | Incorrect. The time does not get longer as the mass increases.
+        [ ] A line that slopes down | Incorrect. The time does not get shorter as the mass increases.
+
+    .. multichoice::
+
+        What does a zero gradient show?
+
+        [x] Changing the mass has no effect on the time for 10 swings | Correct. The DV stays the same whatever the IV is.
+        [ ] The experiment did not work | Incorrect. A flat line is a real result. It shows the IV does not affect the DV.
+        [ ] The heavier bobs swing faster | Incorrect. Then the time would get shorter and the line would slope down.
+
+    .. cloze::
+        :instructions: Complete the trend statement using the first and last rows of the results table.
+
+        As the mass of the pendulum bob increases from 20 g to 100 g, the average time for 10 swings @@stays the same|increases|decreases@@ at @@14.2@@ s.
+
+    .. cloze::
+
+        #. A flat line has a @@zero|negative@@ gradient.
+        #. The trials are slightly different because of small @@random|deliberate@@ errors in timing.
+        #. To change the time for 10 swings, the @@length|mass@@ of the pendulum would need to be changed.
+
+    .. fillin::
+
+        The average time for 10 swings with a 60 g bob is @@14.2@@ s.
+        The average time for 10 swings with a 100 g bob is @@14.2@@ s.

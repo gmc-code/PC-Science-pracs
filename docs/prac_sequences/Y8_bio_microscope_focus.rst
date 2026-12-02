@@ -34,7 +34,7 @@ tap a box.
 
    .. step:: images/Y8_bio_microscope_focus/focus_step4.png
 
-      Carefully move the slide towards you and to the left and note which way the 'e' moves
+      Carefully move the slide towards the viewer and to the left and note which way the 'e' moves
 
    .. step:: images/Y8_bio_microscope_focus/focus_step5.png
 

@@ -179,7 +179,7 @@ of fluctuation and increase the number of trials.
     or personal. *(2 marks)*
 
     **(b)** Explain how this error would affect the group's results. In
-    your answer, refer to the direction of the error and its effect on the
+    the answer, refer to the direction of the error and its effect on the
     accuracy and precision of the results. *(3 marks)*
 
     **(c)** The group repeats each trial five times and calculates a mean

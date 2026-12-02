@@ -61,8 +61,8 @@ Part 1: Labelling the axes
 .. admonition:: Example
     :class: hint
 
-    | A student changes the **mass added** to a spring and measures the **extension of the spring**.
-    | Horizontal axis label: **Mass added (g)**
+    | A student changes the **mass** addedto a spring and measures the **extension of the spring**.
+    | Horizontal axis label: **Mass (g)**
     | Vertical axis label: **Extension of spring (cm)**
 
 Practise labelling the axes
@@ -101,7 +101,7 @@ Practise labelling the axes
     [ ] Temperature of water (min) | Incorrect. Temperature is measured in °C, not minutes.
 
 .. classifying::
-    :instructions: Sort each axis label. Is it written correctly, or does it need fixing?
+    :instructions: Classify each axis label. Is it written correctly, or does it need fixing?
 
     Mass added (g) : Correct label
     Time (s) : Correct label
@@ -344,7 +344,7 @@ Practise titles from tables
 
 ----
 
-Part 4: Label a graph yourself
+Part 4: Label a graph
 ----------------------------------------------------
 
 | The results below are from a Year 7 prac where the length of an elastic band was measured as more washers were hung from it.

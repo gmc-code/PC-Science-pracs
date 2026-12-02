@@ -2,15 +2,16 @@
 Level 1: Simple Straight Lines
 ====================================================
 
-.. admonition:: What you will practise
+.. admonition:: What will be practised
     :class: note
 
     * Plotting whole-number points on easy scales.
     * Recognising a straight-line (linear) graph that passes through the origin.
+    * A straight line that slopes **down** (a negative gradient).
     * Reading values from a table and a graph.
 
-| The coordinates under the pointer are shown to help you find each point. Click on the graph paper to plot a point, then press **Check points**.
-| The questions unlock when your points are correct or when you show the answer.
+| The coordinates under the pointer are shown to help find each point. Click on the graph paper to plot a point, then press **Check points**.
+| The questions unlock when the points are correct or when the answer is shown.
 
 ----
 
@@ -159,7 +160,7 @@ Graph 1.3: Magnesium and acid
     .. fillin::
 
         6 cm of magnesium ribbon makes @@24@@ mL of hydrogen gas.
-        To make 20 mL of gas you would need @@5@@ cm of ribbon.
+        To make 20 mL of gas, @@5@@ cm of ribbon would be needed.
 
 ----
 
@@ -210,3 +211,62 @@ Graph 1.4: Walking at a steady speed
 
         After 12 s the student had walked @@18@@ m.
         The student walked @@1.5@@ m every second.
+
+----
+
+Graph 1.5: A burning candle
+----------------------------------------------------
+
+| *Year 8 Chemistry.* A candle was lit and its length was measured every 10 minutes.
+
+.. admonition:: Gradient
+    :class: hint
+
+    | The **gradient** is how steep the line is.
+    | A line that slopes **up** has a **positive** gradient: the DV increases.
+    | A line that slopes **down** has a **negative** gradient: the DV decreases.
+
+.. activitygroup::
+    :title: A burning candle
+    :reveal: answer
+
+    .. graphing::
+        :iv: Time
+        :iv-unit: min
+        :dv: Length of candle
+        :dv-unit: cm
+        :show-coordinates:
+        :tolerance: 1
+        :height: 8
+
+        0, 20
+        10, 16
+        20, 12
+        30, 8
+        40, 4
+
+    .. multichoice::
+
+        Which way does the line slope?
+
+        [x] Down, so it has a negative gradient | Correct. The length of the candle gets smaller as time goes on.
+        [ ] Up, so it has a positive gradient | Incorrect. A line that slopes up would mean the candle was getting longer.
+        [ ] It is flat | Incorrect. A flat line would mean the length did not change.
+
+    .. cloze::
+        :instructions: Complete the trend statement using the first and last rows of the results table.
+
+        As the time increases from 0 min to 40 min, the length of the candle @@decreases|increases@@ from @@20@@ cm to @@4@@ cm.
+
+    .. cloze::
+
+        #. As the time increases, the length of the candle @@decreases|increases@@ at a @@steady|changing@@ rate.
+        #. Every 10 minutes the candle gets @@4|10@@ cm shorter.
+        #. The line slopes down, so it has a @@negative|positive@@ gradient.
+        #. Burning wax is a @@chemical|physical@@ change.
+
+    .. fillin::
+
+        After 30 min the candle is @@8@@ cm long.
+        The candle gets @@0.4@@ cm shorter every minute.
+        If the pattern continues, the candle will burn out after @@50@@ min.

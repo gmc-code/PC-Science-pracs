@@ -8,7 +8,7 @@ The Globes in Series Investigation
 .. admonition:: About this model investigation
     :class: note
 
-    The Electrical Circuits Practical Inquiry Task asks you to investigate a factor that affects **resistance**.
+    The Electrical Circuits Practical Inquiry Task requires an investigation of a factor that affects **resistance**.
     These pages work through the whole task, step by step, for one choice of independent variable:
     the **number of light globes connected in series**.
 
@@ -18,7 +18,7 @@ The Globes in Series Investigation
     * **Part B: Collection of Data** (results table, calculating resistance, graph)
     * **Part C: Analysis and Evaluation** (trends, theory, precision, errors, application, conclusion)
 
-    Your own investigation may use a different independent variable, but the way each answer is built is the same.
+    The investigation carried out in class may use a different independent variable, but the way each answer is built is the same.
 
 Model data used on these pages
 --------------------------------
@@ -54,7 +54,7 @@ How to use these pages
 
 | How to read the boxes:
 | **Question** — the question from the task booklet.
-| **Key ideas** — the science and skills you need to know.
+| **Key ideas** — the science and skills needed.
 | **Watch out** — common ways to lose marks.
 
 .. toctree::

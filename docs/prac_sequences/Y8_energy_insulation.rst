@@ -38,7 +38,7 @@ tap a box.
 
    .. step:: images/Y8_energy_insulation/insulation_step5.png
 
-      Record your group's results in Table 1 and calculate the temperature difference over the 20 minutes
+      Record the group's results in Table 1 and calculate the temperature difference over the 20 minutes
 
    .. step:: images/Y8_energy_insulation/insulation_step6.png
 

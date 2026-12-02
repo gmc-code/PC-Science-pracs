@@ -150,7 +150,7 @@ recorded rather than after the experiment is complete.
     it as random, systematic, or personal. *(2 marks)*
 
     **(b)** Explain how this error would affect the result for the 1.5 m
-    trial. In your answer, refer to the direction of the error and its
+    trial. In the answer, refer to the direction of the error and its
     effect on the validity of that result. *(3 marks)*
 
     **(c)** The group repeats all trials three times and calculates a mean

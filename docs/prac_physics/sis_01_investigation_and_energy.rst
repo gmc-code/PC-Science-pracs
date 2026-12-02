@@ -21,7 +21,7 @@
     * The ramp is raised to heights of **5, 10, 15 and 20 cm** using books.
     * The distance the marble rolls **along the floor from the end of the ramp** is measured with a measuring tape.
     * Each height is tested **three times** (three trials) and an **average** is calculated.
-    * We cannot easily measure the marble's kinetic energy directly, so we measure **distance rolled** instead. More kinetic energy = the marble rolls further.
+    * The marble's kinetic energy cannot easily be measured directly, so **distance rolled** is measured instead. More kinetic energy = the marble rolls further.
     * Under controlled conditions, the **true (accepted) values** are 30, 60, 90 and 120 cm for ramp heights of 5, 10, 15 and 20 cm.
 
 .. list-table::
@@ -58,7 +58,7 @@ Fill in the gaps
     4. Distance rolled is measured because kinetic energy is hard to measure @@directly@@.
     5. The true values show that doubling the ramp height @@doubles@@ the distance rolled.
 
-Check your understanding
+Check for understanding
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. mcqgroup::
@@ -189,7 +189,7 @@ Fill in the gaps
     4. @@Friction@@ slows the marble down and transforms its energy into heat and sound.
     5. On a rougher ramp, the marble would roll a @@shorter@@ distance.
 
-Check your understanding
+Check for understanding
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. mcqgroup::

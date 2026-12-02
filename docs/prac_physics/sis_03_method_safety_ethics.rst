@@ -43,7 +43,7 @@ Fill in the gaps
     4. Each height is tested three times as repeat @@trials@@.
     5. The marble is let go without being @@pushed@@.
 
-Check your understanding
+Check for understanding
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. mcqgroup::
@@ -184,7 +184,7 @@ Fill in the gaps
     4. A marble on the floor could cause someone to @@slip@@.
     5. Putting a @@barrier@@ at the end of the test area stops the marble rolling away.
 
-Check your understanding
+Check for understanding
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. mcqgroup::
@@ -242,7 +242,7 @@ Check your understanding
         What is a suitable control measure for the stack of books holding up the ramp?
 
         [x] Build a stable stack on the floor and don't stack it too high. | Correct.
-        [ ] Hold the books in your hands. | Incorrect. This makes the height change between trials.
+        [ ] Hold the books by hand. | Incorrect. This makes the height change between trials.
         [ ] Stack the books on a chair. | Incorrect. This makes them more likely to topple.
         [ ] Look at the books carefully. | Incorrect. This is not a specific action.
 
@@ -290,8 +290,8 @@ Check your understanding
 
     * Scientists must record and report **all** results **honestly**, including unexpected ones.
     * An **outlier** (anomaly) is a result that is very different from the others in the same set.
-    * Never change, delete or ignore a result just because it doesn't match what you expected. That is **bias** and is dishonest.
-    * Instead: **record it**, check for a possible error (e.g. the marble hit a table leg), **repeat the trial**, and **explain** in your report if you leave it out of the average.
+    * Never change, delete or ignore a result just because it doesn't match what was expected. That is **bias** and is dishonest.
+    * Instead: **record it**, check for a possible error (e.g. the marble hit a table leg), **repeat the trial**, and **explain** in the report if it is left out of the average.
     * Never make up data, and never copy another group's results without saying so.
 
 .. admonition:: Example scenario
@@ -309,11 +309,11 @@ Fill in the gaps
 
     1. All results must be recorded @@honestly@@.
     2. A result that is very different from the others is called an @@outlier@@.
-    3. Changing a result to match what you expected is @@bias@@.
-    4. Instead of deleting an unusual result, you should @@repeat@@ the trial.
+    3. Changing a result to match what was expected is @@bias@@.
+    4. Instead of deleting an unusual result, the trial should be @@repeated@@.
     5. Never @@copy@@ another group's results without saying so.
 
-Check your understanding
+Check for understanding
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. mcqgroup::
@@ -360,7 +360,7 @@ Check your understanding
     .. multichoice::
         :torf:
 
-        It is acceptable to delete a result because it does not match your prediction.
+        It is acceptable to delete a result because it does not match the prediction.
 
         [ ] True | Incorrect. Deleting results because they don't match is bias.
         [x] False | Correct. Record it, check for errors and repeat the trial.

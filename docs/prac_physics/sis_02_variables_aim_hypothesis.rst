@@ -8,9 +8,9 @@
 .. admonition:: Key ideas
     :class: note
 
-    * The **independent variable (IV)** is the one thing you **change** on purpose. (I change it.)
-    * The **dependent variable (DV)** is what you **measure**. It depends on the IV.
-    * **Controlled variables** are everything else that you keep **the same**, so that only the IV affects the DV. This makes it a **fair test** (a valid experiment).
+    * The **independent variable (IV)** is the one thing that is **changed** on purpose. (Independent: it is changed.)
+    * The **dependent variable (DV)** is what is **measured**. It depends on the IV.
+    * **Controlled variables** are everything else that is kept **the same**, so that only the IV affects the DV. This makes it a **fair test** (a valid experiment).
     * Tip: the research question usually contains both: "How does the **IV** affect the **DV**?"
 
 .. list-table::
@@ -29,7 +29,7 @@
 .. admonition:: Explaining why a variable must be controlled
     :class: hint
 
-    * **Same marble:** a bigger or heavier marble may roll a different distance, so we could not tell whether the ramp height caused the change.
+    * **Same marble:** a bigger or heavier marble may roll a different distance, so it would not be possible to tell whether the ramp height caused the change.
     * **Same floor surface:** carpet has more friction than tiles and would stop the marble sooner, changing the distance rolled.
     * **Released, not pushed:** a push gives the marble extra kinetic energy, so it would roll further for reasons other than the ramp height.
 
@@ -45,13 +45,13 @@ Fill in the gaps
 .. cloze::
     :instructions: Drag each word from the word bank into the correct gap. Each word is used once.
 
-    1. The @@independent@@ variable is the one thing you change on purpose.
-    2. The dependent variable is the thing you @@measure@@.
+    1. The @@independent@@ variable is the one thing that is changed on purpose.
+    2. The dependent variable is the thing that is @@measured@@.
     3. Controlled variables are kept the @@same@@ every trial.
     4. Controlling variables makes the experiment a @@fair@@ test.
     5. In the marble investigation, the independent variable is the ramp @@height@@.
 
-Check your understanding
+Check for understanding
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. mcqgroup::
@@ -63,28 +63,28 @@ Check your understanding
 
         What is the independent variable (IV)?
 
-        [x] The one thing you change on purpose | Correct. "I change it."
-        [ ] The thing you measure | Incorrect. That is the dependent variable.
-        [ ] The things you keep the same | Incorrect. Those are controlled variables.
-        [ ] The result you expect | Incorrect. That is a prediction or hypothesis.
+        [x] The one thing that is changed on purpose | Correct. Independent: it is changed.
+        [ ] The thing that is measured | Incorrect. That is the dependent variable.
+        [ ] The things that are kept the same | Incorrect. Those are controlled variables.
+        [ ] The expected result | Incorrect. That is a prediction or hypothesis.
 
     .. multichoice::
 
         What is the dependent variable (DV)?
 
-        [x] The thing you measure, which depends on the IV | Correct.
-        [ ] The thing you change on purpose | Incorrect. That is the independent variable.
-        [ ] Everything you keep the same | Incorrect. Those are controlled variables.
-        [ ] The equipment you use | Incorrect. Equipment is listed in the materials.
+        [x] The thing that is measured, which depends on the IV | Correct.
+        [ ] The thing that is changed on purpose | Incorrect. That is the independent variable.
+        [ ] Everything that is kept the same | Incorrect. Those are controlled variables.
+        [ ] The equipment used | Incorrect. Equipment is listed in the materials.
 
     .. multichoice::
 
         What are controlled variables?
 
-        [x] Everything else you keep the same so only the IV affects the DV | Correct. This makes it a fair test.
-        [ ] The variable you change | Incorrect. That is the IV.
-        [ ] The variable you measure | Incorrect. That is the DV.
-        [ ] Variables you ignore | Incorrect. Controlled variables must be actively kept the same.
+        [x] Everything else that is kept the same so only the IV affects the DV | Correct. This makes it a fair test.
+        [ ] The variable that is changed | Incorrect. That is the IV.
+        [ ] The variable that is measured | Incorrect. That is the DV.
+        [ ] Variables that are ignored | Incorrect. Controlled variables must be actively kept the same.
 
     .. multichoice::
 
@@ -180,7 +180,7 @@ Fill in the gaps
     3. A good aim names both the independent and the @@dependent@@ variable.
     4. Aims often begin with the words "To @@investigate@@ …".
 
-Check your understanding
+Check for understanding
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. mcqgroup::
@@ -193,7 +193,7 @@ Check your understanding
         What does an aim state?
 
         [x] What the experiment is trying to find out | Correct.
-        [ ] What you think will happen and why | Incorrect. That is a hypothesis.
+        [ ] What is expected to happen and why | Incorrect. That is a hypothesis.
         [ ] The steps of the experiment | Incorrect. That is the method.
         [ ] Whether the hypothesis was supported | Incorrect. That belongs in the conclusion.
 
@@ -314,7 +314,7 @@ Fill in the gaps
     4. It must include a @@scientific@@ reason for the prediction.
     5. Direction words such as increase or @@decrease@@ show what will happen.
 
-Check your understanding
+Check for understanding
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. mcqgroup::

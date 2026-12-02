@@ -51,7 +51,7 @@ Question 14b: Another way to reduce resistance
     :class: important
 
     Investigating other factors that impact resistance, suggest another way that Callum could reduce the resistance
-    in the wires connecting the motor to the battery. In your answer explain why this change would reduce the resistance.
+    in the wires connecting the motor to the battery. In the answer, explain why this change would reduce the resistance.
 
 .. admonition:: Watch out
     :class: warning
@@ -76,7 +76,7 @@ Question 15: Conclusion
 
     Write a conclusion answering the research question using the results.
 
-    * Refer to your aim and hypothesis from Part A.
+    * Refer to the aim and hypothesis from Part A.
     * Summarise the key findings of the experiment with reference to at least one numerical value.
     * Acknowledge one limitation or improvement of the investigation.
 

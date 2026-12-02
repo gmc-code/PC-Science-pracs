@@ -18,7 +18,7 @@ Question 13a: Random error
 .. admonition:: Question 13a
     :class: important
 
-    Identify one random error that may have affected your data.
+    Identify one random error that may have affected the data.
     Explain how this error would impact the final calculated value for resistance.
 
 .. admonition:: Watch out
@@ -64,7 +64,7 @@ Question 13c: Systematic error
 .. admonition:: Question 13c
     :class: important
 
-    Identify one systematic error that may have affected your data.
+    Identify one systematic error that may have affected the data.
     Explain how this error would impact the final calculated value for resistance.
 
 .. admonition:: Watch out

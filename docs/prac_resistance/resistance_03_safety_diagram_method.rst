@@ -16,7 +16,7 @@ Question 5: Safety
 
     * A **hazard** is the thing that could cause harm.
     * A **risk** is the harm that the hazard could cause.
-    * A **safety precaution** is what you do to reduce the risk.
+    * A **safety precaution** is what is done to reduce the risk.
 
 .. list-table::
    :widths: 25 35 40
@@ -84,9 +84,9 @@ Question 7: Method
 .. admonition:: Question 7
     :class: important
 
-    Using your knowledge of electric circuits and the background theory provided (including the materials
-    identified in Question 1), write a method that lists the steps you would use to conduct your investigation
-    of your hypothesis.
+    Using knowledge of electric circuits and the background theory provided (including the materials
+    identified in Question 1), write a method that lists the steps that would be used to conduct an investigation
+    of the hypothesis.
 
 .. admonition:: Key ideas
     :class: note

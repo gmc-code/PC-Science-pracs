@@ -45,7 +45,7 @@ tap a box.
 
    .. step:: images/Y7_yeast/yeast_Step7.png
 
-      Hold tube P in your palm
+      Hold tube P in the palm of the hand
 
    .. step:: images/Y7_yeast/yeast_Step8.png
 

@@ -14,7 +14,7 @@
      - How to check or improve it
    * - Accuracy
      - How close a result is to the **true (accepted) value**.
-     - Compare your average with the true value. A small difference = high accuracy.
+     - Compare the average with the true value. A small difference = high accuracy.
    * - Precision
      - How close the **repeated results are to each other**.
      - Look at the **range** (largest − smallest). A small range = high precision.
@@ -51,7 +51,7 @@ Fill in the gaps
     4. @@Reliability@@ means getting similar results when the experiment is repeated.
     5. @@Validity@@ means the experiment is a fair test of the aim.
 
-Check your understanding
+Check for understanding
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. mcqgroup::
@@ -145,7 +145,7 @@ Check your understanding
         How can validity be improved?
 
         [x] Change only the IV and control all other variables | Correct.
-        [ ] Use the true values instead of your results | Incorrect. This is dishonest.
+        [ ] Use the true values instead of the measured results | Incorrect. This is dishonest.
         [ ] Test the marble on different floors at each height | Incorrect. This adds a new variable.
         [ ] Draw the graph in pen | Incorrect. This has nothing to do with validity.
 
@@ -167,7 +167,7 @@ Check your understanding
      - Check the method and equipment; measure from the correct point. Averaging does NOT fix it.
    * - Parallax error
      - Reading a scale from an **angle** instead of straight on, so the reading looks **bigger or smaller** than it really is.
-     - Put your eye **level with / directly above** the mark and read straight on.
+     - Put the eye **level with / directly above** the mark and read straight on.
    * - Mistakes (human error)
      - Errors like misreading, writing the wrong number or bumping the ramp.
      - Take care, double-check readings, and repeat the trial.
@@ -178,7 +178,7 @@ Check your understanding
     A student measures the **ramp height** by looking down at the ruler from above instead of with their eye level with the top of the ramp → **parallax error**.
     The ramp could be set higher or lower than intended, so the marble would roll a different distance from the one expected for that height.
 
-    **Improvement:** crouch down so your eye is level with the top of the ramp and read the ruler straight on.
+    **Improvement:** crouch down so the eye is level with the top of the ramp and read the ruler straight on.
 
 Fill in the gaps
 ~~~~~~~~~~~~~~~~~~~~~~
@@ -189,10 +189,10 @@ Fill in the gaps
     1. @@Random@@ errors make results scatter above and below the true value.
     2. @@Systematic@@ errors shift every result in the same direction.
     3. Reading a scale from an angle causes @@parallax@@ error.
-    4. To avoid parallax error, keep your eye @@level@@ with the mark.
+    4. To avoid parallax error, keep the eye @@level@@ with the mark.
     5. @@Averaging@@ repeat trials does not fix a systematic error.
 
-Check your understanding
+Check for understanding
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. mcqgroup::
@@ -269,7 +269,7 @@ Check your understanding
         Averaging more repeat trials fixes a systematic error.
 
         [ ] True | Incorrect. Every trial is shifted the same way, so the average is shifted too.
-        [x] False | Correct. You must fix the method or equipment instead.
+        [x] False | Correct. The method or equipment must be fixed instead.
 
     .. multichoice::
 
@@ -322,7 +322,7 @@ Fill in the gaps
     4. Using a different marble at each height adds a new @@variable@@.
     5. Doing only one trial means an outlier cannot be @@spotted@@.
 
-Check your understanding
+Check for understanding
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. mcqgroup::

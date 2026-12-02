@@ -228,7 +228,7 @@ Environmental Bias Quiz
                     :marks: 3
 
                     Explain how this error would affect the group's results.
-                    In your answer, refer to the direction of the error and its effect
+                    In the answer, refer to the direction of the error and its effect
                     on the accuracy and precision of the results.
 
                     .. model-answer::

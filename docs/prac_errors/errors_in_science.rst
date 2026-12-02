@@ -17,7 +17,7 @@ This resource uses a **two-level model**:
 How to Analyse Any Error: A Four-Step Framework
 ------------------------------------------------
 
-Use this framework whenever you are asked to identify, explain, or evaluate
+Use this framework whenever asked to identify, explain, or evaluate
 sources of error.
 
 **Step 1 — Identify the source** *(what caused it?)*

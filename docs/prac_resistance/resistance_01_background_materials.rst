@@ -44,7 +44,7 @@ Question 1: Materials
 .. admonition:: Question 1
     :class: important
 
-    Identify all materials that you will need to complete this investigation.
+    Identify all materials that will be needed to complete this investigation.
 
 .. admonition:: Key ideas
     :class: note
@@ -56,7 +56,7 @@ Question 1: Materials
 .. admonition:: Watch out
     :class: warning
 
-    Count the electrical leads from your circuit diagram. With three globes in series you need
+    Count the electrical leads from the circuit diagram. With three globes in series there are
     five leads for the main loop and two more leads for the voltmeter.
 
 Fill in the gaps

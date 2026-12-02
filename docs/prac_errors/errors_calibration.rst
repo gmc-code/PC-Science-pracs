@@ -212,7 +212,7 @@ Calibration Error Quiz
                     :marks: 3
 
                     Explain how this error would affect the group's weight
-                    measurements. In your answer, refer to the direction of the error and
+                    measurements. In the answer, refer to the direction of the error and
                     its effect on the accuracy and precision of the results.
 
                     .. model-answer::

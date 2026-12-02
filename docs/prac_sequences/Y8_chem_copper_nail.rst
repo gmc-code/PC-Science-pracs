@@ -42,7 +42,7 @@ tap a box.
 
    .. step:: images/Y8_chem_copper_nail/coppernail_step6.png
 
-      Record your qualitative observations of the reaction
+      Record the qualitative observations of the reaction
 
    .. step:: images/Y8_chem_copper_nail/coppernail_step7.png
 

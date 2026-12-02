@@ -31,7 +31,7 @@ Question 10: Trends in the graph
 .. admonition:: Question 10
     :class: important
 
-    Describe all trends in the graph. Use data to support your answer.
+    Describe all trends in the graph. Use data to support the answer.
 
 .. admonition:: Key ideas
     :class: note
@@ -72,7 +72,7 @@ Question 11: Linking results to theory
     * **Ohm's law**: R = V ÷ I.
     * If the **voltage stays the same** and the **current gets smaller**, the **resistance must be larger**.
     * In a **series** circuit there is only one path, so the electrons must pass through **every** globe.
-    * An **observation** is something you saw, e.g. the globes glowed more dimly as more were added.
+    * An **observation** is something that was seen, e.g. the globes glowed more dimly as more were added.
 
 Fill in the gaps
 ~~~~~~~~~~~~~~~~~~~~~~
@@ -94,7 +94,7 @@ Question 12: Precision
 .. admonition:: Question 12
     :class: important
 
-    Using your understanding of precision, explain why it is impossible to draw any conclusions on the precision
+    Using an understanding of precision, explain why it is impossible to draw any conclusions on the precision
     of the data in terms of repeatability.
 
 .. admonition:: Key ideas
@@ -102,7 +102,7 @@ Question 12: Precision
 
     * **Precision** is how **close together** repeated measurements are.
     * **Repeatability** means getting similar results when the **same** experiment is repeated in the same way.
-    * To judge precision you need **more than one trial** for each condition, so the values can be compared.
+    * To judge precision, **more than one trial** is needed for each condition, so the values can be compared.
     * The results table has only **one** reading for each number of globes.
 
 .. admonition:: Watch out

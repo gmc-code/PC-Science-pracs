@@ -26,13 +26,13 @@ How to use these pages
 
 | Each page covers a few sections. After each section:
 | 1. **Fill in the gaps**: drag each word from the word bank into the correct gap (each word is used once).
-| 2. **Check your understanding**: answer 5 multiple-choice questions drawn at random from a bank of 10. Reload the page for a new set.
+| 2. **Check for understanding**: answer 5 multiple-choice questions drawn at random from a bank of 10. Reload the page for a new set.
 
 | How to read the boxes:
-| **Key ideas** — the science and skills you need to know.
+| **Key ideas** — the science and skills needed.
 | **In the marble investigation** — how the idea applies to this practical.
 | **Watch out** — common ways to lose marks.
-| **Sentence starter** — a frame to help you write a full-mark answer.
+| **Sentence starter** — a frame to help write a full-mark answer.
 
 .. toctree::
    :maxdepth: 1

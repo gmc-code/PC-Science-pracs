@@ -177,7 +177,7 @@ or a higher-resolution sensor.
     or personal. *(2 marks)*
 
     **(b)** Explain how this error would affect the group's extension
-    measurements. In your answer, refer to the direction of the error
+    measurements. In the answer, refer to the direction of the error
     and its effect on the accuracy and precision of the results. *(3 marks)*
 
     **(c)** The group repeats each measurement five times and calculates

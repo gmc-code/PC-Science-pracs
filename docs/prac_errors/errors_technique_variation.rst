@@ -172,7 +172,7 @@ precisely as possible and increase the number of trials.
     by hand and classify it as random, systematic, or personal. *(2 marks)*
 
     **(b)** Explain how this error would affect the group's bounce height
-    measurements. In your answer, refer to the direction of the error
+    measurements. In the answer, refer to the direction of the error
     and its effect on the accuracy and precision of the results. *(3 marks)*
 
     **(c)** The student repeats each trial five times and calculates a
