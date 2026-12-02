@@ -2,10 +2,10 @@
 Labelling Graphs: Axes and Titles
 ====================================================
 
-| Before you plot any points, a graph needs **labels on both axes** and a **title**.
+| Before plotting any points, a graph needs **labels on both axes** and a **title**.
 | Practise these here, then use them in every graph in Levels 1 to 5.
 
-.. admonition:: What you will practise
+.. admonition:: What will be practised
     :class: note
 
     * Choosing which variable goes on each axis.
@@ -25,9 +25,9 @@ Part 1: Labelling the axes
    * - Axis
      - What goes on it
    * - Horizontal axis (x-axis)
-     - The **independent variable (IV)**, the variable you **change**.
+     - The **independent variable (IV)**, the variable is **changed**.
    * - Vertical axis (y-axis)
-     - The **dependent variable (DV)**, the variable you **measure**.
+     - The **dependent variable (DV)**, the variable is **measured**.
 
 | An axis label has two parts: the **name of the variable** and its **unit in brackets**.
 | **Name (unit)**, for example: Mass added (g), Time (s), Temperature (°C)
@@ -70,8 +70,8 @@ Practise labelling the axes
 
 .. cloze::
 
-    #. The variable you change is the @@independent|dependent@@ variable. It goes on the @@horizontal|vertical@@ axis.
-    #. The variable you measure is the @@dependent|independent@@ variable. It goes on the @@vertical|horizontal@@ axis.
+    #. The variable that is changed is the @@independent|dependent@@ variable. It goes on the @@horizontal|vertical@@ axis.
+    #. The variable that is measured is the @@dependent|independent@@ variable. It goes on the @@vertical|horizontal@@ axis.
     #. An axis label shows the name of the variable and its @@unit|title@@.
     #. The unit is written in @@brackets|capitals@@ after the name.
 
@@ -348,7 +348,7 @@ Part 4: Label a graph yourself
 ----------------------------------------------------
 
 | The results below are from a Year 7 prac where the length of an elastic band was measured as more washers were hung from it.
-| Type the **names** and **units** into the headings of the results table. Watch the axis labels and the title appear on the graph paper as you type.
+| Type the **names** and **units** into the headings of the results table. Watch the axis labels and the title appear on the graph paper as they are typed.
 
 * Independent variable: number of washers (a count, so no unit)
 * Dependent variable: length of elastic band, measured in cm
@@ -366,7 +366,7 @@ Part 4: Label a graph yourself
 
 .. multichoice::
 
-    What title did the graph make from your headings?
+    What title did the graph make from the headings?
 
     [x] The effect of number of washers on length of elastic band | Correct. The IV comes from the first heading and the DV from the second.
     [ ] The effect of length of elastic band on number of washers | Incorrect. Check that the number of washers is in the first (IV) heading.
