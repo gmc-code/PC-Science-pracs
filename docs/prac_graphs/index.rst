@@ -11,6 +11,7 @@ Prac Graphing
     :caption: Getting started
 
     graphs_00_skills.rst
+    graphs_00b_labelling.rst
 
 
 .. toctree::
