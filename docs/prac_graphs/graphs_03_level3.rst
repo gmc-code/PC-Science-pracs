@@ -31,7 +31,7 @@ Graph 3.1: A cooling cup of water
         :iv-unit: min
         :dv: Temperature
         :dv-unit: °C
-        :zero: x
+        :zero: both
         :height: 10
 
         0, 80

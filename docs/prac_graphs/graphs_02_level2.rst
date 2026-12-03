@@ -197,7 +197,7 @@ Graph 2.4: Heating water
         :dv: Temperature
         :dv-unit: °C
         :line: bestfit
-        :zero: x
+        :zero: both
         :height: 9
 
         0, 22
@@ -249,7 +249,7 @@ Graph 2.5: Lowering a block into water
         :iv-unit: cm
         :dv: Spring balance reading
         :dv-unit: N
-        :zero: x
+        ::zero: both
         :height: 9
 
         0, 4.0

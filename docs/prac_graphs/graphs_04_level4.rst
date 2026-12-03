@@ -33,8 +33,8 @@ Graph 4.1: Rotocopter wing length
         :dv: Fall time
         :dv-unit: s
         :line: bestfit
-        :zero: x
-        :height: 8
+        :zero: both
+        :height: 10
 
         4, 1.12, 1.08, 1.10
         6, 1.31, 1.35, 1.30

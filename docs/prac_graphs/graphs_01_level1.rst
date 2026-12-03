@@ -237,7 +237,7 @@ Graph 1.5: A burning candle
         :dv-unit: cm
         :show-coordinates:
         :tolerance: 1
-        :height: 8
+        :height: 9
 
         0, 20
         10, 16
